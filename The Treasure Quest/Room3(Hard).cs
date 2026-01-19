@@ -19,7 +19,9 @@ namespace The_Treasure_Quest
 
         private void R3_Load(object sender, EventArgs e)
         {
+            this.ClientSize = new Size(1000, 1000);
 
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         private void pictureBox50_Click(object sender, EventArgs e)

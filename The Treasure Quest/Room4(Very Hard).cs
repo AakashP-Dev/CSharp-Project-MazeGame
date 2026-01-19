@@ -21,5 +21,12 @@ namespace The_Treasure_Quest
         {
 
         }
+
+        private void R4_Load(object sender, EventArgs e)
+        {
+            this.ClientSize = new Size(1000, 1000);
+
+            this.StartPosition = FormStartPosition.CenterScreen;
+        }
     }
 }

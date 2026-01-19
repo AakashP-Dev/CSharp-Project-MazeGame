@@ -118,67 +118,70 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="brick wall pattern" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\brick wall pattern.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="brick wall pattern1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\brick wall pattern1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="button bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\button bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Game Title" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Game Title.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Home_Page background" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Home_Page background.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="level-1 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\level-1 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="level-2 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\level-2 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="level-3 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\level-3 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="level-4 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\level-4 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Main Interface BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Main Interface BG.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Room 3 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Room 3 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="next_room_entrance" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Game assets\next_room_entrance.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Option_Board bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Option_Board bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="brick wall pattern1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\brick wall pattern1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Player" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Player.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="level-1 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\level-1 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Game Title" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Game Title.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="level-4 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\level-4 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="brick wall pattern" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\brick wall pattern.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Wall Design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Wall Design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Home_Page background" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Home_Page background.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Room 1 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Game assets\Room 1 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Treasure_chest" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Treasure_chest.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="Room 2 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Game assets\Room 2 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Room 3 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Room 3 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Room 4 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Room 4 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="TextBox Design" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Game assets\TextBox Design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Option_Board bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Option_Board bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="level-2 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\level-2 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="button bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\button bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Main Interface BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Main Interface BG.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Player" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Player.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="tile set1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Game assets\tile set1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Treasure_chest" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Treasure_chest.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Room 4 BG" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\Room 4 BG.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Wall Design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Game assets\Wall Design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="level-3 design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\level-3 design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pixel heart" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Game assets\pixel heart.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

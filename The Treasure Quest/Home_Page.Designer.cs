@@ -60,6 +60,7 @@
             this.EnterBtn.TabIndex = 1;
             this.EnterBtn.Text = "Enter";
             this.EnterBtn.UseVisualStyleBackColor = false;
+            this.EnterBtn.Click += new System.EventHandler(this.EnterBtn_Click_);
             // 
             // Home_Page
             // 
@@ -71,6 +72,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Name = "Home_Page";
             this.Text = "Home_Page";
+            this.Load += new System.EventHandler(this.Home_Page_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 

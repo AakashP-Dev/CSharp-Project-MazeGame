@@ -16,5 +16,17 @@ namespace The_Treasure_Quest
         {
             InitializeComponent();
         }
+
+        private void Home_Page_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void EnterBtn_Click_(object sender, EventArgs e)
+        {
+            R1 level1 = new R1();
+            level1.Show();
+            this.Hide();
+        }
     }
 }
