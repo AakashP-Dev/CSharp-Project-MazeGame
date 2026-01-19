@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(R1));
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
@@ -60,6 +61,10 @@
             this.heart1 = new System.Windows.Forms.PictureBox();
             this.heart2 = new System.Windows.Forms.PictureBox();
             this.heart3 = new System.Windows.Forms.PictureBox();
+            this.pictureBox27 = new System.Windows.Forms.PictureBox();
+            this.heart5 = new System.Windows.Forms.PictureBox();
+            this.heart4 = new System.Windows.Forms.PictureBox();
+            this.InvincibleTimer = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
@@ -91,15 +96,18 @@
             ((System.ComponentModel.ISupportInitialize)(this.heart1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.heart2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.heart3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox27)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart4)).BeginInit();
             this.SuspendLayout();
             // 
             // pictureBox1
             // 
             this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
-            this.pictureBox1.Location = new System.Drawing.Point(42, 58);
+            this.pictureBox1.Location = new System.Drawing.Point(760, 80);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(45, 849);
+            this.pictureBox1.Size = new System.Drawing.Size(35, 468);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Tag = "Wall";
@@ -108,9 +116,9 @@
             // 
             this.pictureBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
-            this.pictureBox2.Location = new System.Drawing.Point(831, 58);
+            this.pictureBox2.Location = new System.Drawing.Point(30, 80);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(45, 744);
+            this.pictureBox2.Size = new System.Drawing.Size(35, 547);
             this.pictureBox2.TabIndex = 1;
             this.pictureBox2.TabStop = false;
             this.pictureBox2.Tag = "Wall";
@@ -119,9 +127,9 @@
             // 
             this.pictureBox3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox3.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox3.BackgroundImage")));
-            this.pictureBox3.Location = new System.Drawing.Point(42, 862);
+            this.pictureBox3.Location = new System.Drawing.Point(30, 592);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(834, 45);
+            this.pictureBox3.Size = new System.Drawing.Size(797, 35);
             this.pictureBox3.TabIndex = 2;
             this.pictureBox3.TabStop = false;
             this.pictureBox3.Tag = "Wall";
@@ -130,9 +138,9 @@
             // 
             this.pictureBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox4.BackgroundImage")));
-            this.pictureBox4.Location = new System.Drawing.Point(629, 572);
+            this.pictureBox4.Location = new System.Drawing.Point(61, 430);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(45, 335);
+            this.pictureBox4.Size = new System.Drawing.Size(217, 35);
             this.pictureBox4.TabIndex = 3;
             this.pictureBox4.TabStop = false;
             this.pictureBox4.Tag = "Wall";
@@ -141,9 +149,9 @@
             // 
             this.pictureBox5.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox5.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox5.BackgroundImage")));
-            this.pictureBox5.Location = new System.Drawing.Point(727, 757);
+            this.pictureBox5.Location = new System.Drawing.Point(529, 273);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(149, 45);
+            this.pictureBox5.Size = new System.Drawing.Size(129, 35);
             this.pictureBox5.TabIndex = 4;
             this.pictureBox5.TabStop = false;
             this.pictureBox5.Tag = "Wall";
@@ -152,9 +160,9 @@
             // 
             this.pictureBox6.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox6.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox6.BackgroundImage")));
-            this.pictureBox6.Location = new System.Drawing.Point(363, 525);
+            this.pictureBox6.Location = new System.Drawing.Point(320, 354);
             this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(45, 258);
+            this.pictureBox6.Size = new System.Drawing.Size(35, 194);
             this.pictureBox6.TabIndex = 5;
             this.pictureBox6.TabStop = false;
             this.pictureBox6.Tag = "Wall";
@@ -163,9 +171,9 @@
             // 
             this.pictureBox7.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox7.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox7.BackgroundImage")));
-            this.pictureBox7.Location = new System.Drawing.Point(169, 738);
+            this.pictureBox7.Location = new System.Drawing.Point(145, 513);
             this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(408, 45);
+            this.pictureBox7.Size = new System.Drawing.Size(380, 35);
             this.pictureBox7.TabIndex = 6;
             this.pictureBox7.TabStop = false;
             this.pictureBox7.Tag = "Wall";
@@ -174,9 +182,9 @@
             // 
             this.pictureBox8.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox8.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox8.BackgroundImage")));
-            this.pictureBox8.Location = new System.Drawing.Point(42, 642);
+            this.pictureBox8.Location = new System.Drawing.Point(641, 513);
             this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(271, 45);
+            this.pictureBox8.Size = new System.Drawing.Size(186, 35);
             this.pictureBox8.TabIndex = 7;
             this.pictureBox8.TabStop = false;
             this.pictureBox8.Tag = "Wall";
@@ -185,9 +193,9 @@
             // 
             this.pictureBox9.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox9.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox9.BackgroundImage")));
-            this.pictureBox9.Location = new System.Drawing.Point(195, 395);
+            this.pictureBox9.Location = new System.Drawing.Point(529, 176);
             this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(45, 197);
+            this.pictureBox9.Size = new System.Drawing.Size(35, 132);
             this.pictureBox9.TabIndex = 8;
             this.pictureBox9.TabStop = false;
             this.pictureBox9.Tag = "Wall";
@@ -196,9 +204,9 @@
             // 
             this.pictureBox10.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox10.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox10.BackgroundImage")));
-            this.pictureBox10.Location = new System.Drawing.Point(145, 373);
+            this.pictureBox10.Location = new System.Drawing.Point(320, 354);
             this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(409, 45);
+            this.pictureBox10.Size = new System.Drawing.Size(153, 35);
             this.pictureBox10.TabIndex = 9;
             this.pictureBox10.TabStop = false;
             this.pictureBox10.Tag = "Wall";
@@ -207,9 +215,9 @@
             // 
             this.pictureBox11.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox11.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox11.BackgroundImage")));
-            this.pictureBox11.Location = new System.Drawing.Point(145, 235);
+            this.pictureBox11.Location = new System.Drawing.Point(109, 176);
             this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(51, 183);
+            this.pictureBox11.Size = new System.Drawing.Size(35, 111);
             this.pictureBox11.TabIndex = 10;
             this.pictureBox11.TabStop = false;
             this.pictureBox11.Tag = "Wall";
@@ -218,9 +226,9 @@
             // 
             this.pictureBox12.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox12.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox12.BackgroundImage")));
-            this.pictureBox12.Location = new System.Drawing.Point(145, 235);
+            this.pictureBox12.Location = new System.Drawing.Point(30, 47);
             this.pictureBox12.Name = "pictureBox12";
-            this.pictureBox12.Size = new System.Drawing.Size(95, 45);
+            this.pictureBox12.Size = new System.Drawing.Size(104, 34);
             this.pictureBox12.TabIndex = 11;
             this.pictureBox12.TabStop = false;
             // 
@@ -228,9 +236,9 @@
             // 
             this.pictureBox13.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox13.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox13.BackgroundImage")));
-            this.pictureBox13.Location = new System.Drawing.Point(363, 525);
+            this.pictureBox13.Location = new System.Drawing.Point(362, 176);
             this.pictureBox13.Name = "pictureBox13";
-            this.pictureBox13.Size = new System.Drawing.Size(191, 45);
+            this.pictureBox13.Size = new System.Drawing.Size(202, 35);
             this.pictureBox13.TabIndex = 12;
             this.pictureBox13.TabStop = false;
             this.pictureBox13.Tag = "Wall";
@@ -239,9 +247,9 @@
             // 
             this.pictureBox14.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox14.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox14.BackgroundImage")));
-            this.pictureBox14.Location = new System.Drawing.Point(509, 373);
+            this.pictureBox14.Location = new System.Drawing.Point(438, 252);
             this.pictureBox14.Name = "pictureBox14";
-            this.pictureBox14.Size = new System.Drawing.Size(45, 197);
+            this.pictureBox14.Size = new System.Drawing.Size(35, 137);
             this.pictureBox14.TabIndex = 13;
             this.pictureBox14.TabStop = false;
             this.pictureBox14.Tag = "Wall";
@@ -250,9 +258,9 @@
             // 
             this.pictureBox15.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox15.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox15.BackgroundImage")));
-            this.pictureBox15.Location = new System.Drawing.Point(597, 574);
+            this.pictureBox15.Location = new System.Drawing.Point(531, 364);
             this.pictureBox15.Name = "pictureBox15";
-            this.pictureBox15.Size = new System.Drawing.Size(127, 113);
+            this.pictureBox15.Size = new System.Drawing.Size(127, 101);
             this.pictureBox15.TabIndex = 14;
             this.pictureBox15.TabStop = false;
             this.pictureBox15.Tag = "Wall";
@@ -261,9 +269,9 @@
             // 
             this.pictureBox16.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox16.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox16.BackgroundImage")));
-            this.pictureBox16.Location = new System.Drawing.Point(679, 402);
+            this.pictureBox16.Location = new System.Drawing.Point(170, 252);
             this.pictureBox16.Name = "pictureBox16";
-            this.pictureBox16.Size = new System.Drawing.Size(45, 175);
+            this.pictureBox16.Size = new System.Drawing.Size(35, 137);
             this.pictureBox16.TabIndex = 15;
             this.pictureBox16.TabStop = false;
             this.pictureBox16.Tag = "Wall";
@@ -272,9 +280,9 @@
             // 
             this.pictureBox18.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox18.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox18.BackgroundImage")));
-            this.pictureBox18.Location = new System.Drawing.Point(776, 252);
+            this.pictureBox18.Location = new System.Drawing.Point(710, 190);
             this.pictureBox18.Name = "pictureBox18";
-            this.pictureBox18.Size = new System.Drawing.Size(99, 317);
+            this.pictureBox18.Size = new System.Drawing.Size(85, 325);
             this.pictureBox18.TabIndex = 17;
             this.pictureBox18.TabStop = false;
             this.pictureBox18.Tag = "Wall";
@@ -283,9 +291,9 @@
             // 
             this.pictureBox19.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox19.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox19.BackgroundImage")));
-            this.pictureBox19.Location = new System.Drawing.Point(605, 395);
+            this.pictureBox19.Location = new System.Drawing.Point(109, 176);
             this.pictureBox19.Name = "pictureBox19";
-            this.pictureBox19.Size = new System.Drawing.Size(119, 45);
+            this.pictureBox19.Size = new System.Drawing.Size(117, 35);
             this.pictureBox19.TabIndex = 18;
             this.pictureBox19.TabStop = false;
             // 
@@ -293,9 +301,9 @@
             // 
             this.pictureBox20.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox20.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox20.BackgroundImage")));
-            this.pictureBox20.Location = new System.Drawing.Point(605, 248);
+            this.pictureBox20.Location = new System.Drawing.Point(623, 273);
             this.pictureBox20.Name = "pictureBox20";
-            this.pictureBox20.Size = new System.Drawing.Size(45, 192);
+            this.pictureBox20.Size = new System.Drawing.Size(35, 140);
             this.pictureBox20.TabIndex = 19;
             this.pictureBox20.TabStop = false;
             this.pictureBox20.Tag = "Wall";
@@ -304,9 +312,9 @@
             // 
             this.pictureBox21.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox21.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox21.BackgroundImage")));
-            this.pictureBox21.Location = new System.Drawing.Point(410, 230);
+            this.pictureBox21.Location = new System.Drawing.Point(109, 252);
             this.pictureBox21.Name = "pictureBox21";
-            this.pictureBox21.Size = new System.Drawing.Size(240, 45);
+            this.pictureBox21.Size = new System.Drawing.Size(359, 35);
             this.pictureBox21.TabIndex = 20;
             this.pictureBox21.TabStop = false;
             this.pictureBox21.Tag = "Wall";
@@ -315,9 +323,9 @@
             // 
             this.pictureBox22.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox22.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox22.BackgroundImage")));
-            this.pictureBox22.Location = new System.Drawing.Point(161, 58);
+            this.pictureBox22.Location = new System.Drawing.Point(101, 80);
             this.pictureBox22.Name = "pictureBox22";
-            this.pictureBox22.Size = new System.Drawing.Size(714, 89);
+            this.pictureBox22.Size = new System.Drawing.Size(694, 45);
             this.pictureBox22.TabIndex = 21;
             this.pictureBox22.TabStop = false;
             this.pictureBox22.Tag = "Wall";
@@ -326,9 +334,9 @@
             // 
             this.pictureBox23.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox23.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox23.BackgroundImage")));
-            this.pictureBox23.Location = new System.Drawing.Point(283, 134);
+            this.pictureBox23.Location = new System.Drawing.Point(565, 390);
             this.pictureBox23.Name = "pictureBox23";
-            this.pictureBox23.Size = new System.Drawing.Size(58, 239);
+            this.pictureBox23.Size = new System.Drawing.Size(35, 203);
             this.pictureBox23.TabIndex = 22;
             this.pictureBox23.TabStop = false;
             this.pictureBox23.Tag = "Wall";
@@ -337,9 +345,9 @@
             // 
             this.pictureBox24.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox24.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox24.BackgroundImage")));
-            this.pictureBox24.Location = new System.Drawing.Point(694, 144);
+            this.pictureBox24.Location = new System.Drawing.Point(623, 80);
             this.pictureBox24.Name = "pictureBox24";
-            this.pictureBox24.Size = new System.Drawing.Size(45, 91);
+            this.pictureBox24.Size = new System.Drawing.Size(35, 78);
             this.pictureBox24.TabIndex = 23;
             this.pictureBox24.TabStop = false;
             this.pictureBox24.Tag = "Wall";
@@ -348,9 +356,9 @@
             // 
             this.pictureBox17.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox17.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox17.BackgroundImage")));
-            this.pictureBox17.Location = new System.Drawing.Point(42, 8);
+            this.pictureBox17.Location = new System.Drawing.Point(691, 166);
             this.pictureBox17.Name = "pictureBox17";
-            this.pictureBox17.Size = new System.Drawing.Size(167, 50);
+            this.pictureBox17.Size = new System.Drawing.Size(104, 35);
             this.pictureBox17.TabIndex = 24;
             this.pictureBox17.TabStop = false;
             this.pictureBox17.Tag = "Wall";
@@ -359,9 +367,9 @@
             // 
             this.pictureBox25.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox25.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox25.BackgroundImage")));
-            this.pictureBox25.Location = new System.Drawing.Point(876, 757);
+            this.pictureBox25.Location = new System.Drawing.Point(263, 80);
             this.pictureBox25.Name = "pictureBox25";
-            this.pictureBox25.Size = new System.Drawing.Size(45, 150);
+            this.pictureBox25.Size = new System.Drawing.Size(35, 204);
             this.pictureBox25.TabIndex = 25;
             this.pictureBox25.TabStop = false;
             this.pictureBox25.Tag = "Wall";
@@ -372,9 +380,9 @@
             this.pictureBox26.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox26.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.next_room_entrance;
             this.pictureBox26.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox26.Location = new System.Drawing.Point(87, 58);
+            this.pictureBox26.Location = new System.Drawing.Point(63, 80);
             this.pictureBox26.Name = "pictureBox26";
-            this.pictureBox26.Size = new System.Drawing.Size(74, 86);
+            this.pictureBox26.Size = new System.Drawing.Size(39, 45);
             this.pictureBox26.TabIndex = 26;
             this.pictureBox26.TabStop = false;
             this.pictureBox26.Tag = "Wall";
@@ -385,9 +393,9 @@
             this.R2_Entry.BackColor = System.Drawing.Color.Transparent;
             this.R2_Entry.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.next_room_entrance;
             this.R2_Entry.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.R2_Entry.Location = new System.Drawing.Point(814, 802);
+            this.R2_Entry.Location = new System.Drawing.Point(755, 548);
             this.R2_Entry.Name = "R2_Entry";
-            this.R2_Entry.Size = new System.Drawing.Size(62, 62);
+            this.R2_Entry.Size = new System.Drawing.Size(40, 45);
             this.R2_Entry.TabIndex = 27;
             this.R2_Entry.TabStop = false;
             this.R2_Entry.Tag = "YouWon";
@@ -398,47 +406,92 @@
             this.Player.BackColor = System.Drawing.Color.Transparent;
             this.Player.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Player;
             this.Player.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.Player.Location = new System.Drawing.Point(106, 167);
+            this.Player.Location = new System.Drawing.Point(71, 131);
             this.Player.Name = "Player";
-            this.Player.Size = new System.Drawing.Size(34, 48);
+            this.Player.Size = new System.Drawing.Size(30, 41);
             this.Player.TabIndex = 28;
             this.Player.TabStop = false;
             // 
             // heart1
             // 
+            this.heart1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.heart1.BackColor = System.Drawing.Color.Transparent;
             this.heart1.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
             this.heart1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.heart1.Location = new System.Drawing.Point(811, 2);
+            this.heart1.Location = new System.Drawing.Point(342, 26);
             this.heart1.Name = "heart1";
-            this.heart1.Size = new System.Drawing.Size(50, 50);
+            this.heart1.Size = new System.Drawing.Size(35, 35);
             this.heart1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.heart1.TabIndex = 29;
             this.heart1.TabStop = false;
             // 
             // heart2
             // 
+            this.heart2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.heart2.BackColor = System.Drawing.Color.Transparent;
             this.heart2.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
             this.heart2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.heart2.Location = new System.Drawing.Point(867, 2);
+            this.heart2.Location = new System.Drawing.Point(383, 26);
             this.heart2.Name = "heart2";
-            this.heart2.Size = new System.Drawing.Size(50, 50);
+            this.heart2.Size = new System.Drawing.Size(35, 35);
             this.heart2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.heart2.TabIndex = 30;
             this.heart2.TabStop = false;
             // 
             // heart3
             // 
+            this.heart3.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.heart3.BackColor = System.Drawing.Color.Transparent;
             this.heart3.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
             this.heart3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.heart3.Location = new System.Drawing.Point(923, 2);
+            this.heart3.Location = new System.Drawing.Point(424, 26);
             this.heart3.Name = "heart3";
-            this.heart3.Size = new System.Drawing.Size(50, 50);
+            this.heart3.Size = new System.Drawing.Size(35, 35);
             this.heart3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.heart3.TabIndex = 31;
             this.heart3.TabStop = false;
+            // 
+            // pictureBox27
+            // 
+            this.pictureBox27.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox27.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox27.BackgroundImage")));
+            this.pictureBox27.Location = new System.Drawing.Point(792, 513);
+            this.pictureBox27.Name = "pictureBox27";
+            this.pictureBox27.Size = new System.Drawing.Size(35, 114);
+            this.pictureBox27.TabIndex = 32;
+            this.pictureBox27.TabStop = false;
+            this.pictureBox27.Tag = "Wall";
+            // 
+            // heart5
+            // 
+            this.heart5.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart5.BackColor = System.Drawing.Color.Transparent;
+            this.heart5.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart5.Location = new System.Drawing.Point(506, 26);
+            this.heart5.Name = "heart5";
+            this.heart5.Size = new System.Drawing.Size(35, 35);
+            this.heart5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart5.TabIndex = 34;
+            this.heart5.TabStop = false;
+            // 
+            // heart4
+            // 
+            this.heart4.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart4.BackColor = System.Drawing.Color.Transparent;
+            this.heart4.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart4.Location = new System.Drawing.Point(465, 26);
+            this.heart4.Name = "heart4";
+            this.heart4.Size = new System.Drawing.Size(35, 35);
+            this.heart4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart4.TabIndex = 33;
+            this.heart4.TabStop = false;
+            // 
+            // InvincibleTimer
+            // 
+            this.InvincibleTimer.Interval = 1000;
+            this.InvincibleTimer.Tick += new System.EventHandler(this.InvincibleTimer_Tick);
             // 
             // R1
             // 
@@ -446,7 +499,12 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Room_1_BG;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(982, 953);
+            this.ClientSize = new System.Drawing.Size(882, 653);
+            this.Controls.Add(this.heart5);
+            this.Controls.Add(this.heart4);
+            this.Controls.Add(this.pictureBox27);
+            this.Controls.Add(this.pictureBox22);
+            this.Controls.Add(this.pictureBox15);
             this.Controls.Add(this.heart3);
             this.Controls.Add(this.heart2);
             this.Controls.Add(this.heart1);
@@ -457,12 +515,10 @@
             this.Controls.Add(this.pictureBox17);
             this.Controls.Add(this.pictureBox24);
             this.Controls.Add(this.pictureBox23);
-            this.Controls.Add(this.pictureBox22);
             this.Controls.Add(this.pictureBox21);
             this.Controls.Add(this.pictureBox20);
             this.Controls.Add(this.pictureBox19);
             this.Controls.Add(this.pictureBox18);
-            this.Controls.Add(this.pictureBox15);
             this.Controls.Add(this.pictureBox16);
             this.Controls.Add(this.pictureBox14);
             this.Controls.Add(this.pictureBox13);
@@ -470,14 +526,14 @@
             this.Controls.Add(this.pictureBox11);
             this.Controls.Add(this.pictureBox10);
             this.Controls.Add(this.pictureBox9);
-            this.Controls.Add(this.pictureBox8);
             this.Controls.Add(this.pictureBox7);
             this.Controls.Add(this.pictureBox6);
             this.Controls.Add(this.pictureBox5);
-            this.Controls.Add(this.pictureBox4);
-            this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.pictureBox4);
+            this.Controls.Add(this.pictureBox3);
+            this.Controls.Add(this.pictureBox8);
             this.DoubleBuffered = true;
             this.KeyPreview = true;
             this.Name = "R1";
@@ -516,6 +572,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.heart1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.heart2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.heart3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox27)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart4)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -553,5 +612,9 @@
         private System.Windows.Forms.PictureBox heart1;
         private System.Windows.Forms.PictureBox heart2;
         private System.Windows.Forms.PictureBox heart3;
+        private System.Windows.Forms.PictureBox pictureBox27;
+        private System.Windows.Forms.PictureBox heart5;
+        private System.Windows.Forms.PictureBox heart4;
+        private System.Windows.Forms.Timer InvincibleTimer;
     }
 }

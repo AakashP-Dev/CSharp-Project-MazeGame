@@ -28,7 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(R4));
+            this.pictureBox33 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
@@ -61,7 +63,6 @@
             this.pictureBox30 = new System.Windows.Forms.PictureBox();
             this.pictureBox31 = new System.Windows.Forms.PictureBox();
             this.pictureBox32 = new System.Windows.Forms.PictureBox();
-            this.pictureBox33 = new System.Windows.Forms.PictureBox();
             this.pictureBox34 = new System.Windows.Forms.PictureBox();
             this.pictureBox35 = new System.Windows.Forms.PictureBox();
             this.pictureBox36 = new System.Windows.Forms.PictureBox();
@@ -79,7 +80,6 @@
             this.pictureBox48 = new System.Windows.Forms.PictureBox();
             this.pictureBox49 = new System.Windows.Forms.PictureBox();
             this.pictureBox50 = new System.Windows.Forms.PictureBox();
-            this.pictureBox51 = new System.Windows.Forms.PictureBox();
             this.pictureBox52 = new System.Windows.Forms.PictureBox();
             this.pictureBox53 = new System.Windows.Forms.PictureBox();
             this.pictureBox54 = new System.Windows.Forms.PictureBox();
@@ -137,10 +137,17 @@
             this.pictureBox106 = new System.Windows.Forms.PictureBox();
             this.pictureBox107 = new System.Windows.Forms.PictureBox();
             this.pictureBox108 = new System.Windows.Forms.PictureBox();
+            this.heart3 = new System.Windows.Forms.PictureBox();
+            this.heart2 = new System.Windows.Forms.PictureBox();
+            this.heart1 = new System.Windows.Forms.PictureBox();
             this.pictureBox109 = new System.Windows.Forms.PictureBox();
             this.pictureBox110 = new System.Windows.Forms.PictureBox();
-            this.pictureBox111 = new System.Windows.Forms.PictureBox();
-            this.pictureBox112 = new System.Windows.Forms.PictureBox();
+            this.R2_Entry = new System.Windows.Forms.PictureBox();
+            this.Player = new System.Windows.Forms.PictureBox();
+            this.heart5 = new System.Windows.Forms.PictureBox();
+            this.heart4 = new System.Windows.Forms.PictureBox();
+            this.InvincibleTimer = new System.Windows.Forms.Timer(this.components);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox33)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
@@ -173,7 +180,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox30)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox31)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox32)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox33)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox34)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox35)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox36)).BeginInit();
@@ -191,7 +197,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox48)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox49)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox50)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox51)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox52)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox53)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox54)).BeginInit();
@@ -249,1138 +254,1312 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox106)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox107)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox108)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox109)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox110)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox111)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox112)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.R2_Entry)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Player)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart4)).BeginInit();
             this.SuspendLayout();
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
-            this.pictureBox1.Location = new System.Drawing.Point(44, 68);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(866, 20);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
-            // pictureBox2
-            // 
-            this.pictureBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
-            this.pictureBox2.Location = new System.Drawing.Point(44, 912);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(866, 20);
-            this.pictureBox2.TabIndex = 1;
-            this.pictureBox2.TabStop = false;
-            // 
-            // pictureBox3
-            // 
-            this.pictureBox3.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox3.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox3.BackgroundImage")));
-            this.pictureBox3.Location = new System.Drawing.Point(215, 130);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(299, 20);
-            this.pictureBox3.TabIndex = 2;
-            this.pictureBox3.TabStop = false;
-            // 
-            // pictureBox4
-            // 
-            this.pictureBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox4.BackgroundImage")));
-            this.pictureBox4.Location = new System.Drawing.Point(558, 130);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(128, 20);
-            this.pictureBox4.TabIndex = 3;
-            this.pictureBox4.TabStop = false;
-            // 
-            // pictureBox5
-            // 
-            this.pictureBox5.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox5.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox5.BackgroundImage")));
-            this.pictureBox5.Location = new System.Drawing.Point(386, 182);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(241, 20);
-            this.pictureBox5.TabIndex = 4;
-            this.pictureBox5.TabStop = false;
-            // 
-            // pictureBox6
-            // 
-            this.pictureBox6.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox6.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox6.BackgroundImage")));
-            this.pictureBox6.Location = new System.Drawing.Point(786, 239);
-            this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(70, 20);
-            this.pictureBox6.TabIndex = 5;
-            this.pictureBox6.TabStop = false;
-            // 
-            // pictureBox7
-            // 
-            this.pictureBox7.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox7.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox7.BackgroundImage")));
-            this.pictureBox7.Location = new System.Drawing.Point(615, 239);
-            this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(126, 20);
-            this.pictureBox7.TabIndex = 6;
-            this.pictureBox7.TabStop = false;
-            // 
-            // pictureBox8
-            // 
-            this.pictureBox8.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox8.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox8.BackgroundImage")));
-            this.pictureBox8.Location = new System.Drawing.Point(444, 239);
-            this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(70, 20);
-            this.pictureBox8.TabIndex = 7;
-            this.pictureBox8.TabStop = false;
-            // 
-            // pictureBox9
-            // 
-            this.pictureBox9.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox9.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox9.BackgroundImage")));
-            this.pictureBox9.Location = new System.Drawing.Point(672, 182);
-            this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox9.TabIndex = 8;
-            this.pictureBox9.TabStop = false;
-            // 
-            // pictureBox10
-            // 
-            this.pictureBox10.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox10.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox10.BackgroundImage")));
-            this.pictureBox10.Location = new System.Drawing.Point(330, 239);
-            this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox10.TabIndex = 9;
-            this.pictureBox10.TabStop = false;
-            // 
-            // pictureBox11
-            // 
-            this.pictureBox11.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox11.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox11.BackgroundImage")));
-            this.pictureBox11.Location = new System.Drawing.Point(503, 408);
-            this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(183, 20);
-            this.pictureBox11.TabIndex = 10;
-            this.pictureBox11.TabStop = false;
-            // 
-            // pictureBox12
-            // 
-            this.pictureBox12.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox12.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox12.BackgroundImage")));
-            this.pictureBox12.Location = new System.Drawing.Point(215, 182);
-            this.pictureBox12.Name = "pictureBox12";
-            this.pictureBox12.Size = new System.Drawing.Size(72, 20);
-            this.pictureBox12.TabIndex = 11;
-            this.pictureBox12.TabStop = false;
-            // 
-            // pictureBox13
-            // 
-            this.pictureBox13.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox13.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox13.BackgroundImage")));
-            this.pictureBox13.Location = new System.Drawing.Point(44, 239);
-            this.pictureBox13.Name = "pictureBox13";
-            this.pictureBox13.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox13.TabIndex = 12;
-            this.pictureBox13.TabStop = false;
-            // 
-            // pictureBox14
-            // 
-            this.pictureBox14.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox14.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox14.BackgroundImage")));
-            this.pictureBox14.Location = new System.Drawing.Point(158, 239);
-            this.pictureBox14.Name = "pictureBox14";
-            this.pictureBox14.Size = new System.Drawing.Size(72, 20);
-            this.pictureBox14.TabIndex = 13;
-            this.pictureBox14.TabStop = false;
-            // 
-            // pictureBox15
-            // 
-            this.pictureBox15.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox15.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox15.BackgroundImage")));
-            this.pictureBox15.Location = new System.Drawing.Point(559, 296);
-            this.pictureBox15.Name = "pictureBox15";
-            this.pictureBox15.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox15.TabIndex = 14;
-            this.pictureBox15.TabStop = false;
-            // 
-            // pictureBox16
-            // 
-            this.pictureBox16.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox16.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox16.BackgroundImage")));
-            this.pictureBox16.Location = new System.Drawing.Point(216, 293);
-            this.pictureBox16.Name = "pictureBox16";
-            this.pictureBox16.Size = new System.Drawing.Size(71, 20);
-            this.pictureBox16.TabIndex = 15;
-            this.pictureBox16.TabStop = false;
-            // 
-            // pictureBox17
-            // 
-            this.pictureBox17.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox17.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox17.BackgroundImage")));
-            this.pictureBox17.Location = new System.Drawing.Point(102, 353);
-            this.pictureBox17.Name = "pictureBox17";
-            this.pictureBox17.Size = new System.Drawing.Size(355, 20);
-            this.pictureBox17.TabIndex = 16;
-            this.pictureBox17.TabStop = false;
-            // 
-            // pictureBox18
-            // 
-            this.pictureBox18.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox18.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox18.BackgroundImage")));
-            this.pictureBox18.Location = new System.Drawing.Point(844, 293);
-            this.pictureBox18.Name = "pictureBox18";
-            this.pictureBox18.Size = new System.Drawing.Size(66, 20);
-            this.pictureBox18.TabIndex = 17;
-            this.pictureBox18.TabStop = false;
-            // 
-            // pictureBox19
-            // 
-            this.pictureBox19.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox19.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox19.BackgroundImage")));
-            this.pictureBox19.Location = new System.Drawing.Point(729, 293);
-            this.pictureBox19.Name = "pictureBox19";
-            this.pictureBox19.Size = new System.Drawing.Size(70, 20);
-            this.pictureBox19.TabIndex = 18;
-            this.pictureBox19.TabStop = false;
-            // 
-            // pictureBox20
-            // 
-            this.pictureBox20.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox20.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox20.BackgroundImage")));
-            this.pictureBox20.Location = new System.Drawing.Point(330, 408);
-            this.pictureBox20.Name = "pictureBox20";
-            this.pictureBox20.Size = new System.Drawing.Size(127, 20);
-            this.pictureBox20.TabIndex = 19;
-            this.pictureBox20.TabStop = false;
-            // 
-            // pictureBox21
-            // 
-            this.pictureBox21.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox21.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox21.BackgroundImage")));
-            this.pictureBox21.Location = new System.Drawing.Point(102, 293);
-            this.pictureBox21.Name = "pictureBox21";
-            this.pictureBox21.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox21.TabIndex = 20;
-            this.pictureBox21.TabStop = false;
-            // 
-            // pictureBox22
-            // 
-            this.pictureBox22.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox22.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox22.BackgroundImage")));
-            this.pictureBox22.Location = new System.Drawing.Point(558, 353);
-            this.pictureBox22.Name = "pictureBox22";
-            this.pictureBox22.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox22.TabIndex = 21;
-            this.pictureBox22.TabStop = false;
-            // 
-            // pictureBox23
-            // 
-            this.pictureBox23.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox23.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox23.BackgroundImage")));
-            this.pictureBox23.Location = new System.Drawing.Point(672, 353);
-            this.pictureBox23.Name = "pictureBox23";
-            this.pictureBox23.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox23.TabIndex = 22;
-            this.pictureBox23.TabStop = false;
-            // 
-            // pictureBox24
-            // 
-            this.pictureBox24.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox24.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox24.BackgroundImage")));
-            this.pictureBox24.Location = new System.Drawing.Point(729, 408);
-            this.pictureBox24.Name = "pictureBox24";
-            this.pictureBox24.Size = new System.Drawing.Size(70, 20);
-            this.pictureBox24.TabIndex = 23;
-            this.pictureBox24.TabStop = false;
-            // 
-            // pictureBox25
-            // 
-            this.pictureBox25.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox25.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox25.BackgroundImage")));
-            this.pictureBox25.Location = new System.Drawing.Point(44, 408);
-            this.pictureBox25.Name = "pictureBox25";
-            this.pictureBox25.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox25.TabIndex = 24;
-            this.pictureBox25.TabStop = false;
-            // 
-            // pictureBox26
-            // 
-            this.pictureBox26.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox26.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox26.BackgroundImage")));
-            this.pictureBox26.Location = new System.Drawing.Point(386, 459);
-            this.pictureBox26.Name = "pictureBox26";
-            this.pictureBox26.Size = new System.Drawing.Size(128, 20);
-            this.pictureBox26.TabIndex = 25;
-            this.pictureBox26.TabStop = false;
-            // 
-            // pictureBox27
-            // 
-            this.pictureBox27.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox27.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox27.BackgroundImage")));
-            this.pictureBox27.Location = new System.Drawing.Point(215, 408);
-            this.pictureBox27.Name = "pictureBox27";
-            this.pictureBox27.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox27.TabIndex = 26;
-            this.pictureBox27.TabStop = false;
-            // 
-            // pictureBox28
-            // 
-            this.pictureBox28.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox28.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox28.BackgroundImage")));
-            this.pictureBox28.Location = new System.Drawing.Point(786, 459);
-            this.pictureBox28.Name = "pictureBox28";
-            this.pictureBox28.Size = new System.Drawing.Size(70, 20);
-            this.pictureBox28.TabIndex = 27;
-            this.pictureBox28.TabStop = false;
-            // 
-            // pictureBox29
-            // 
-            this.pictureBox29.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox29.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox29.BackgroundImage")));
-            this.pictureBox29.Location = new System.Drawing.Point(558, 459);
-            this.pictureBox29.Name = "pictureBox29";
-            this.pictureBox29.Size = new System.Drawing.Size(183, 20);
-            this.pictureBox29.TabIndex = 28;
-            this.pictureBox29.TabStop = false;
-            // 
-            // pictureBox30
-            // 
-            this.pictureBox30.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox30.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox30.BackgroundImage")));
-            this.pictureBox30.Location = new System.Drawing.Point(274, 459);
-            this.pictureBox30.Name = "pictureBox30";
-            this.pictureBox30.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox30.TabIndex = 29;
-            this.pictureBox30.TabStop = false;
-            // 
-            // pictureBox31
-            // 
-            this.pictureBox31.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox31.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox31.BackgroundImage")));
-            this.pictureBox31.Location = new System.Drawing.Point(102, 518);
-            this.pictureBox31.Name = "pictureBox31";
-            this.pictureBox31.Size = new System.Drawing.Size(69, 20);
-            this.pictureBox31.TabIndex = 30;
-            this.pictureBox31.TabStop = false;
-            // 
-            // pictureBox32
-            // 
-            this.pictureBox32.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox32.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox32.BackgroundImage")));
-            this.pictureBox32.Location = new System.Drawing.Point(215, 518);
-            this.pictureBox32.Name = "pictureBox32";
-            this.pictureBox32.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox32.TabIndex = 31;
-            this.pictureBox32.TabStop = false;
             // 
             // pictureBox33
             // 
             this.pictureBox33.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox33.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox33.BackgroundImage")));
-            this.pictureBox33.Location = new System.Drawing.Point(444, 518);
+            this.pictureBox33.Location = new System.Drawing.Point(43, 48);
             this.pictureBox33.Name = "pictureBox33";
-            this.pictureBox33.Size = new System.Drawing.Size(127, 20);
-            this.pictureBox33.TabIndex = 32;
+            this.pictureBox33.Size = new System.Drawing.Size(778, 15);
+            this.pictureBox33.TabIndex = 61;
             this.pictureBox33.TabStop = false;
+            this.pictureBox33.Tag = "Wall";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.Location = new System.Drawing.Point(43, 631);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(778, 15);
+            this.pictureBox1.TabIndex = 62;
+            this.pictureBox1.TabStop = false;
+            this.pictureBox1.Tag = "Wall";
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
+            this.pictureBox2.Location = new System.Drawing.Point(197, 90);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(159, 15);
+            this.pictureBox2.TabIndex = 63;
+            this.pictureBox2.TabStop = false;
+            this.pictureBox2.Tag = "Wall";
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox3.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox3.BackgroundImage")));
+            this.pictureBox3.Location = new System.Drawing.Point(504, 90);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(113, 15);
+            this.pictureBox3.TabIndex = 64;
+            this.pictureBox3.TabStop = false;
+            this.pictureBox3.Tag = "Wall";
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox4.BackgroundImage")));
+            this.pictureBox4.Location = new System.Drawing.Point(350, 131);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(215, 15);
+            this.pictureBox4.TabIndex = 65;
+            this.pictureBox4.TabStop = false;
+            this.pictureBox4.Tag = "Wall";
+            // 
+            // pictureBox5
+            // 
+            this.pictureBox5.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox5.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox5.BackgroundImage")));
+            this.pictureBox5.Location = new System.Drawing.Point(401, 90);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox5.TabIndex = 66;
+            this.pictureBox5.TabStop = false;
+            this.pictureBox5.Tag = "Wall";
+            // 
+            // pictureBox6
+            // 
+            this.pictureBox6.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox6.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox6.BackgroundImage")));
+            this.pictureBox6.Location = new System.Drawing.Point(605, 131);
+            this.pictureBox6.Name = "pictureBox6";
+            this.pictureBox6.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox6.TabIndex = 67;
+            this.pictureBox6.TabStop = false;
+            this.pictureBox6.Tag = "Wall";
+            // 
+            // pictureBox7
+            // 
+            this.pictureBox7.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox7.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox7.BackgroundImage")));
+            this.pictureBox7.Location = new System.Drawing.Point(708, 164);
+            this.pictureBox7.Name = "pictureBox7";
+            this.pictureBox7.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox7.TabIndex = 68;
+            this.pictureBox7.TabStop = false;
+            this.pictureBox7.Tag = "Wall";
+            // 
+            // pictureBox8
+            // 
+            this.pictureBox8.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox8.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox8.BackgroundImage")));
+            this.pictureBox8.Location = new System.Drawing.Point(197, 131);
+            this.pictureBox8.Name = "pictureBox8";
+            this.pictureBox8.Size = new System.Drawing.Size(60, 15);
+            this.pictureBox8.TabIndex = 69;
+            this.pictureBox8.TabStop = false;
+            this.pictureBox8.Tag = "Wall";
+            // 
+            // pictureBox9
+            // 
+            this.pictureBox9.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox9.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox9.BackgroundImage")));
+            this.pictureBox9.Location = new System.Drawing.Point(43, 164);
+            this.pictureBox9.Name = "pictureBox9";
+            this.pictureBox9.Size = new System.Drawing.Size(60, 15);
+            this.pictureBox9.TabIndex = 70;
+            this.pictureBox9.TabStop = false;
+            this.pictureBox9.Tag = "Wall";
+            // 
+            // pictureBox10
+            // 
+            this.pictureBox10.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox10.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox10.BackgroundImage")));
+            this.pictureBox10.Location = new System.Drawing.Point(145, 164);
+            this.pictureBox10.Name = "pictureBox10";
+            this.pictureBox10.Size = new System.Drawing.Size(62, 15);
+            this.pictureBox10.TabIndex = 71;
+            this.pictureBox10.TabStop = false;
+            this.pictureBox10.Tag = "Wall";
+            // 
+            // pictureBox11
+            // 
+            this.pictureBox11.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox11.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox11.BackgroundImage")));
+            this.pictureBox11.Location = new System.Drawing.Point(303, 164);
+            this.pictureBox11.Name = "pictureBox11";
+            this.pictureBox11.Size = new System.Drawing.Size(53, 15);
+            this.pictureBox11.TabIndex = 72;
+            this.pictureBox11.TabStop = false;
+            this.pictureBox11.Tag = "Wall";
+            // 
+            // pictureBox12
+            // 
+            this.pictureBox12.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox12.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox12.BackgroundImage")));
+            this.pictureBox12.Location = new System.Drawing.Point(401, 173);
+            this.pictureBox12.Name = "pictureBox12";
+            this.pictureBox12.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox12.TabIndex = 73;
+            this.pictureBox12.TabStop = false;
+            this.pictureBox12.Tag = "Wall";
+            // 
+            // pictureBox13
+            // 
+            this.pictureBox13.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox13.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox13.BackgroundImage")));
+            this.pictureBox13.Location = new System.Drawing.Point(554, 173);
+            this.pictureBox13.Name = "pictureBox13";
+            this.pictureBox13.Size = new System.Drawing.Size(114, 15);
+            this.pictureBox13.TabIndex = 74;
+            this.pictureBox13.TabStop = false;
+            this.pictureBox13.Tag = "Wall";
+            // 
+            // pictureBox14
+            // 
+            this.pictureBox14.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox14.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox14.BackgroundImage")));
+            this.pictureBox14.Location = new System.Drawing.Point(94, 205);
+            this.pictureBox14.Name = "pictureBox14";
+            this.pictureBox14.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox14.TabIndex = 75;
+            this.pictureBox14.TabStop = false;
+            this.pictureBox14.Tag = "Wall";
+            // 
+            // pictureBox15
+            // 
+            this.pictureBox15.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox15.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox15.BackgroundImage")));
+            this.pictureBox15.Location = new System.Drawing.Point(197, 205);
+            this.pictureBox15.Name = "pictureBox15";
+            this.pictureBox15.Size = new System.Drawing.Size(60, 15);
+            this.pictureBox15.TabIndex = 76;
+            this.pictureBox15.TabStop = false;
+            this.pictureBox15.Tag = "Wall";
+            // 
+            // pictureBox16
+            // 
+            this.pictureBox16.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox16.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox16.BackgroundImage")));
+            this.pictureBox16.Location = new System.Drawing.Point(504, 205);
+            this.pictureBox16.Name = "pictureBox16";
+            this.pictureBox16.Size = new System.Drawing.Size(61, 12);
+            this.pictureBox16.TabIndex = 77;
+            this.pictureBox16.TabStop = false;
+            this.pictureBox16.Tag = "Wall";
+            // 
+            // pictureBox17
+            // 
+            this.pictureBox17.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox17.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox17.BackgroundImage")));
+            this.pictureBox17.Location = new System.Drawing.Point(760, 205);
+            this.pictureBox17.Name = "pictureBox17";
+            this.pictureBox17.Size = new System.Drawing.Size(61, 15);
+            this.pictureBox17.TabIndex = 78;
+            this.pictureBox17.TabStop = false;
+            this.pictureBox17.Tag = "Wall";
+            // 
+            // pictureBox18
+            // 
+            this.pictureBox18.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox18.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox18.BackgroundImage")));
+            this.pictureBox18.Location = new System.Drawing.Point(504, 246);
+            this.pictureBox18.Name = "pictureBox18";
+            this.pictureBox18.Size = new System.Drawing.Size(61, 15);
+            this.pictureBox18.TabIndex = 79;
+            this.pictureBox18.TabStop = false;
+            this.pictureBox18.Tag = "Wall";
+            // 
+            // pictureBox19
+            // 
+            this.pictureBox19.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox19.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox19.BackgroundImage")));
+            this.pictureBox19.Location = new System.Drawing.Point(605, 247);
+            this.pictureBox19.Name = "pictureBox19";
+            this.pictureBox19.Size = new System.Drawing.Size(63, 10);
+            this.pictureBox19.TabIndex = 80;
+            this.pictureBox19.TabStop = false;
+            this.pictureBox19.Tag = "Wall";
+            // 
+            // pictureBox20
+            // 
+            this.pictureBox20.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox20.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox20.BackgroundImage")));
+            this.pictureBox20.Location = new System.Drawing.Point(659, 205);
+            this.pictureBox20.Name = "pictureBox20";
+            this.pictureBox20.Size = new System.Drawing.Size(57, 15);
+            this.pictureBox20.TabIndex = 81;
+            this.pictureBox20.TabStop = false;
+            this.pictureBox20.Tag = "Wall";
+            // 
+            // pictureBox21
+            // 
+            this.pictureBox21.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox21.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox21.BackgroundImage")));
+            this.pictureBox21.Location = new System.Drawing.Point(94, 246);
+            this.pictureBox21.Name = "pictureBox21";
+            this.pictureBox21.Size = new System.Drawing.Size(322, 15);
+            this.pictureBox21.TabIndex = 82;
+            this.pictureBox21.TabStop = false;
+            this.pictureBox21.Tag = "Wall";
+            // 
+            // pictureBox22
+            // 
+            this.pictureBox22.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox22.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox22.BackgroundImage")));
+            this.pictureBox22.Location = new System.Drawing.Point(43, 284);
+            this.pictureBox22.Name = "pictureBox22";
+            this.pictureBox22.Size = new System.Drawing.Size(60, 15);
+            this.pictureBox22.TabIndex = 83;
+            this.pictureBox22.TabStop = false;
+            this.pictureBox22.Tag = "Wall";
+            // 
+            // pictureBox23
+            // 
+            this.pictureBox23.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox23.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox23.BackgroundImage")));
+            this.pictureBox23.Location = new System.Drawing.Point(200, 289);
+            this.pictureBox23.Name = "pictureBox23";
+            this.pictureBox23.Size = new System.Drawing.Size(60, 10);
+            this.pictureBox23.TabIndex = 84;
+            this.pictureBox23.TabStop = false;
+            this.pictureBox23.Tag = "Wall";
+            // 
+            // pictureBox24
+            // 
+            this.pictureBox24.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox24.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox24.BackgroundImage")));
+            this.pictureBox24.Location = new System.Drawing.Point(303, 284);
+            this.pictureBox24.Name = "pictureBox24";
+            this.pictureBox24.Size = new System.Drawing.Size(107, 15);
+            this.pictureBox24.TabIndex = 85;
+            this.pictureBox24.TabStop = false;
+            this.pictureBox24.Tag = "Wall";
+            // 
+            // pictureBox25
+            // 
+            this.pictureBox25.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox25.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox25.BackgroundImage")));
+            this.pictureBox25.Location = new System.Drawing.Point(457, 284);
+            this.pictureBox25.Name = "pictureBox25";
+            this.pictureBox25.Size = new System.Drawing.Size(160, 15);
+            this.pictureBox25.TabIndex = 86;
+            this.pictureBox25.TabStop = false;
+            this.pictureBox25.Tag = "Wall";
+            // 
+            // pictureBox26
+            // 
+            this.pictureBox26.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox26.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox26.BackgroundImage")));
+            this.pictureBox26.Location = new System.Drawing.Point(659, 284);
+            this.pictureBox26.Name = "pictureBox26";
+            this.pictureBox26.Size = new System.Drawing.Size(57, 15);
+            this.pictureBox26.TabIndex = 87;
+            this.pictureBox26.TabStop = false;
+            this.pictureBox26.Tag = "Wall";
+            // 
+            // pictureBox27
+            // 
+            this.pictureBox27.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox27.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox27.BackgroundImage")));
+            this.pictureBox27.Location = new System.Drawing.Point(350, 322);
+            this.pictureBox27.Name = "pictureBox27";
+            this.pictureBox27.Size = new System.Drawing.Size(114, 15);
+            this.pictureBox27.TabIndex = 88;
+            this.pictureBox27.TabStop = false;
+            this.pictureBox27.Tag = "Wall";
+            // 
+            // pictureBox28
+            // 
+            this.pictureBox28.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox28.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox28.BackgroundImage")));
+            this.pictureBox28.Location = new System.Drawing.Point(248, 327);
+            this.pictureBox28.Name = "pictureBox28";
+            this.pictureBox28.Size = new System.Drawing.Size(63, 10);
+            this.pictureBox28.TabIndex = 89;
+            this.pictureBox28.TabStop = false;
+            this.pictureBox28.Tag = "Wall";
+            // 
+            // pictureBox29
+            // 
+            this.pictureBox29.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox29.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox29.BackgroundImage")));
+            this.pictureBox29.Location = new System.Drawing.Point(504, 327);
+            this.pictureBox29.Name = "pictureBox29";
+            this.pictureBox29.Size = new System.Drawing.Size(164, 10);
+            this.pictureBox29.TabIndex = 90;
+            this.pictureBox29.TabStop = false;
+            this.pictureBox29.Tag = "Wall";
+            // 
+            // pictureBox30
+            // 
+            this.pictureBox30.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox30.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox30.BackgroundImage")));
+            this.pictureBox30.Location = new System.Drawing.Point(94, 362);
+            this.pictureBox30.Name = "pictureBox30";
+            this.pictureBox30.Size = new System.Drawing.Size(52, 15);
+            this.pictureBox30.TabIndex = 91;
+            this.pictureBox30.TabStop = false;
+            this.pictureBox30.Tag = "Wall";
+            // 
+            // pictureBox31
+            // 
+            this.pictureBox31.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox31.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox31.BackgroundImage")));
+            this.pictureBox31.Location = new System.Drawing.Point(197, 362);
+            this.pictureBox31.Name = "pictureBox31";
+            this.pictureBox31.Size = new System.Drawing.Size(60, 10);
+            this.pictureBox31.TabIndex = 92;
+            this.pictureBox31.TabStop = false;
+            this.pictureBox31.Tag = "Wall";
+            // 
+            // pictureBox32
+            // 
+            this.pictureBox32.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox32.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox32.BackgroundImage")));
+            this.pictureBox32.Location = new System.Drawing.Point(401, 362);
+            this.pictureBox32.Name = "pictureBox32";
+            this.pictureBox32.Size = new System.Drawing.Size(114, 15);
+            this.pictureBox32.TabIndex = 93;
+            this.pictureBox32.TabStop = false;
+            this.pictureBox32.Tag = "Wall";
             // 
             // pictureBox34
             // 
             this.pictureBox34.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox34.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox34.BackgroundImage")));
-            this.pictureBox34.Location = new System.Drawing.Point(672, 518);
+            this.pictureBox34.Location = new System.Drawing.Point(605, 362);
             this.pictureBox34.Name = "pictureBox34";
-            this.pictureBox34.Size = new System.Drawing.Size(238, 20);
-            this.pictureBox34.TabIndex = 33;
+            this.pictureBox34.Size = new System.Drawing.Size(216, 15);
+            this.pictureBox34.TabIndex = 94;
             this.pictureBox34.TabStop = false;
+            this.pictureBox34.Tag = "Wall";
             // 
             // pictureBox35
             // 
             this.pictureBox35.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox35.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox35.BackgroundImage")));
-            this.pictureBox35.Location = new System.Drawing.Point(158, 572);
+            this.pictureBox35.Location = new System.Drawing.Point(708, 322);
             this.pictureBox35.Name = "pictureBox35";
-            this.pictureBox35.Size = new System.Drawing.Size(72, 20);
-            this.pictureBox35.TabIndex = 34;
+            this.pictureBox35.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox35.TabIndex = 95;
             this.pictureBox35.TabStop = false;
+            this.pictureBox35.Tag = "Wall";
             // 
             // pictureBox36
             // 
             this.pictureBox36.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox36.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox36.BackgroundImage")));
-            this.pictureBox36.Location = new System.Drawing.Point(274, 572);
+            this.pictureBox36.Location = new System.Drawing.Point(144, 400);
             this.pictureBox36.Name = "pictureBox36";
-            this.pictureBox36.Size = new System.Drawing.Size(297, 20);
-            this.pictureBox36.TabIndex = 35;
+            this.pictureBox36.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox36.TabIndex = 96;
             this.pictureBox36.TabStop = false;
+            this.pictureBox36.Tag = "Wall";
             // 
             // pictureBox37
             // 
             this.pictureBox37.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox37.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox37.BackgroundImage")));
-            this.pictureBox37.Location = new System.Drawing.Point(44, 633);
+            this.pictureBox37.Location = new System.Drawing.Point(248, 400);
             this.pictureBox37.Name = "pictureBox37";
-            this.pictureBox37.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox37.TabIndex = 36;
+            this.pictureBox37.Size = new System.Drawing.Size(267, 15);
+            this.pictureBox37.TabIndex = 97;
             this.pictureBox37.TabStop = false;
+            this.pictureBox37.Tag = "Wall";
             // 
             // pictureBox38
             // 
             this.pictureBox38.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox38.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox38.BackgroundImage")));
-            this.pictureBox38.Location = new System.Drawing.Point(158, 633);
+            this.pictureBox38.Location = new System.Drawing.Point(659, 438);
             this.pictureBox38.Name = "pictureBox38";
-            this.pictureBox38.Size = new System.Drawing.Size(72, 20);
-            this.pictureBox38.TabIndex = 37;
+            this.pictureBox38.Size = new System.Drawing.Size(112, 15);
+            this.pictureBox38.TabIndex = 98;
             this.pictureBox38.TabStop = false;
+            this.pictureBox38.Tag = "Wall";
             // 
             // pictureBox39
             // 
             this.pictureBox39.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox39.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox39.BackgroundImage")));
-            this.pictureBox39.Location = new System.Drawing.Point(386, 633);
+            this.pictureBox39.Location = new System.Drawing.Point(760, 493);
             this.pictureBox39.Name = "pictureBox39";
-            this.pictureBox39.Size = new System.Drawing.Size(128, 20);
-            this.pictureBox39.TabIndex = 38;
+            this.pictureBox39.Size = new System.Drawing.Size(61, 15);
+            this.pictureBox39.TabIndex = 99;
             this.pictureBox39.TabStop = false;
+            this.pictureBox39.Tag = "Wall";
             // 
             // pictureBox40
             // 
             this.pictureBox40.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox40.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox40.BackgroundImage")));
-            this.pictureBox40.Location = new System.Drawing.Point(729, 633);
+            this.pictureBox40.Location = new System.Drawing.Point(760, 527);
             this.pictureBox40.Name = "pictureBox40";
-            this.pictureBox40.Size = new System.Drawing.Size(127, 20);
-            this.pictureBox40.TabIndex = 39;
+            this.pictureBox40.Size = new System.Drawing.Size(61, 15);
+            this.pictureBox40.TabIndex = 100;
             this.pictureBox40.TabStop = false;
+            this.pictureBox40.Tag = "Wall";
             // 
             // pictureBox41
             // 
             this.pictureBox41.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox41.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox41.BackgroundImage")));
-            this.pictureBox41.Location = new System.Drawing.Point(216, 686);
+            this.pictureBox41.Location = new System.Drawing.Point(577, 507);
             this.pictureBox41.Name = "pictureBox41";
-            this.pictureBox41.Size = new System.Drawing.Size(126, 20);
-            this.pictureBox41.TabIndex = 40;
+            this.pictureBox41.Size = new System.Drawing.Size(146, 15);
+            this.pictureBox41.TabIndex = 101;
             this.pictureBox41.TabStop = false;
+            this.pictureBox41.Tag = "Wall";
             // 
             // pictureBox42
             // 
             this.pictureBox42.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox42.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox42.BackgroundImage")));
-            this.pictureBox42.Location = new System.Drawing.Point(558, 686);
+            this.pictureBox42.Location = new System.Drawing.Point(504, 588);
             this.pictureBox42.Name = "pictureBox42";
-            this.pictureBox42.Size = new System.Drawing.Size(128, 20);
-            this.pictureBox42.TabIndex = 41;
+            this.pictureBox42.Size = new System.Drawing.Size(61, 15);
+            this.pictureBox42.TabIndex = 102;
             this.pictureBox42.TabStop = false;
+            this.pictureBox42.Tag = "Wall";
             // 
             // pictureBox43
             // 
             this.pictureBox43.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox43.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox43.BackgroundImage")));
-            this.pictureBox43.Location = new System.Drawing.Point(844, 686);
+            this.pictureBox43.Location = new System.Drawing.Point(401, 588);
             this.pictureBox43.Name = "pictureBox43";
-            this.pictureBox43.Size = new System.Drawing.Size(66, 20);
-            this.pictureBox43.TabIndex = 42;
+            this.pictureBox43.Size = new System.Drawing.Size(63, 15);
+            this.pictureBox43.TabIndex = 103;
             this.pictureBox43.TabStop = false;
+            this.pictureBox43.Tag = "Wall";
             // 
             // pictureBox44
             // 
             this.pictureBox44.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox44.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox44.BackgroundImage")));
-            this.pictureBox44.Location = new System.Drawing.Point(102, 743);
+            this.pictureBox44.Location = new System.Drawing.Point(303, 588);
             this.pictureBox44.Name = "pictureBox44";
-            this.pictureBox44.Size = new System.Drawing.Size(181, 20);
-            this.pictureBox44.TabIndex = 43;
+            this.pictureBox44.Size = new System.Drawing.Size(53, 15);
+            this.pictureBox44.TabIndex = 104;
             this.pictureBox44.TabStop = false;
+            this.pictureBox44.Tag = "Wall";
             // 
             // pictureBox45
             // 
             this.pictureBox45.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox45.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox45.BackgroundImage")));
-            this.pictureBox45.Location = new System.Drawing.Point(330, 743);
+            this.pictureBox45.Location = new System.Drawing.Point(94, 588);
             this.pictureBox45.Name = "pictureBox45";
-            this.pictureBox45.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox45.TabIndex = 44;
+            this.pictureBox45.Size = new System.Drawing.Size(163, 15);
+            this.pictureBox45.TabIndex = 105;
             this.pictureBox45.TabStop = false;
+            this.pictureBox45.Tag = "Wall";
             // 
             // pictureBox46
             // 
             this.pictureBox46.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox46.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox46.BackgroundImage")));
-            this.pictureBox46.Location = new System.Drawing.Point(615, 743);
+            this.pictureBox46.Location = new System.Drawing.Point(43, 542);
             this.pictureBox46.Name = "pictureBox46";
-            this.pictureBox46.Size = new System.Drawing.Size(184, 20);
-            this.pictureBox46.TabIndex = 45;
+            this.pictureBox46.Size = new System.Drawing.Size(164, 15);
+            this.pictureBox46.TabIndex = 106;
             this.pictureBox46.TabStop = false;
+            this.pictureBox46.Tag = "Wall";
             // 
             // pictureBox47
             // 
             this.pictureBox47.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox47.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox47.BackgroundImage")));
-            this.pictureBox47.Location = new System.Drawing.Point(844, 743);
+            this.pictureBox47.Location = new System.Drawing.Point(248, 542);
             this.pictureBox47.Name = "pictureBox47";
-            this.pictureBox47.Size = new System.Drawing.Size(66, 20);
-            this.pictureBox47.TabIndex = 46;
+            this.pictureBox47.Size = new System.Drawing.Size(162, 15);
+            this.pictureBox47.TabIndex = 107;
             this.pictureBox47.TabStop = false;
+            this.pictureBox47.Tag = "Wall";
             // 
             // pictureBox48
             // 
             this.pictureBox48.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox48.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox48.BackgroundImage")));
-            this.pictureBox48.Location = new System.Drawing.Point(44, 798);
+            this.pictureBox48.Location = new System.Drawing.Point(452, 542);
             this.pictureBox48.Name = "pictureBox48";
-            this.pictureBox48.Size = new System.Drawing.Size(186, 20);
-            this.pictureBox48.TabIndex = 47;
+            this.pictureBox48.Size = new System.Drawing.Size(113, 15);
+            this.pictureBox48.TabIndex = 108;
             this.pictureBox48.TabStop = false;
+            this.pictureBox48.Tag = "Wall";
             // 
             // pictureBox49
             // 
             this.pictureBox49.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox49.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox49.BackgroundImage")));
-            this.pictureBox49.Location = new System.Drawing.Point(274, 798);
+            this.pictureBox49.Location = new System.Drawing.Point(296, 493);
             this.pictureBox49.Name = "pictureBox49";
-            this.pictureBox49.Size = new System.Drawing.Size(183, 20);
-            this.pictureBox49.TabIndex = 48;
+            this.pictureBox49.Size = new System.Drawing.Size(53, 15);
+            this.pictureBox49.TabIndex = 109;
             this.pictureBox49.TabStop = false;
+            this.pictureBox49.Tag = "Wall";
             // 
             // pictureBox50
             // 
             this.pictureBox50.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox50.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox50.BackgroundImage")));
-            this.pictureBox50.Location = new System.Drawing.Point(494, 798);
+            this.pictureBox50.Location = new System.Drawing.Point(94, 504);
             this.pictureBox50.Name = "pictureBox50";
-            this.pictureBox50.Size = new System.Drawing.Size(134, 20);
-            this.pictureBox50.TabIndex = 49;
+            this.pictureBox50.Size = new System.Drawing.Size(163, 15);
+            this.pictureBox50.TabIndex = 110;
             this.pictureBox50.TabStop = false;
-            // 
-            // pictureBox51
-            // 
-            this.pictureBox51.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox51.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox51.BackgroundImage")));
-            this.pictureBox51.Location = new System.Drawing.Point(559, 857);
-            this.pictureBox51.Name = "pictureBox51";
-            this.pictureBox51.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox51.TabIndex = 50;
-            this.pictureBox51.TabStop = false;
+            this.pictureBox50.Tag = "Wall";
             // 
             // pictureBox52
             // 
             this.pictureBox52.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox52.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox52.BackgroundImage")));
-            this.pictureBox52.Location = new System.Drawing.Point(330, 857);
+            this.pictureBox52.Location = new System.Drawing.Point(43, 437);
             this.pictureBox52.Name = "pictureBox52";
-            this.pictureBox52.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox52.TabIndex = 51;
+            this.pictureBox52.Size = new System.Drawing.Size(60, 15);
+            this.pictureBox52.TabIndex = 112;
             this.pictureBox52.TabStop = false;
+            this.pictureBox52.Tag = "Wall";
             // 
             // pictureBox53
             // 
             this.pictureBox53.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox53.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox53.BackgroundImage")));
-            this.pictureBox53.Location = new System.Drawing.Point(444, 857);
+            this.pictureBox53.Location = new System.Drawing.Point(145, 437);
             this.pictureBox53.Name = "pictureBox53";
-            this.pictureBox53.Size = new System.Drawing.Size(68, 20);
-            this.pictureBox53.TabIndex = 52;
+            this.pictureBox53.Size = new System.Drawing.Size(62, 15);
+            this.pictureBox53.TabIndex = 113;
             this.pictureBox53.TabStop = false;
+            this.pictureBox53.Tag = "Wall";
             // 
             // pictureBox54
             // 
             this.pictureBox54.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox54.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox54.BackgroundImage")));
-            this.pictureBox54.Location = new System.Drawing.Point(44, 68);
+            this.pictureBox54.Location = new System.Drawing.Point(350, 452);
             this.pictureBox54.Name = "pictureBox54";
-            this.pictureBox54.Size = new System.Drawing.Size(20, 864);
-            this.pictureBox54.TabIndex = 53;
+            this.pictureBox54.Size = new System.Drawing.Size(114, 15);
+            this.pictureBox54.TabIndex = 114;
             this.pictureBox54.TabStop = false;
+            this.pictureBox54.Tag = "Wall";
             // 
             // pictureBox55
             // 
             this.pictureBox55.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox55.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox55.BackgroundImage")));
-            this.pictureBox55.Location = new System.Drawing.Point(890, 68);
+            this.pictureBox55.Location = new System.Drawing.Point(504, 463);
             this.pictureBox55.Name = "pictureBox55";
-            this.pictureBox55.Size = new System.Drawing.Size(20, 864);
-            this.pictureBox55.TabIndex = 54;
+            this.pictureBox55.Size = new System.Drawing.Size(113, 15);
+            this.pictureBox55.TabIndex = 115;
             this.pictureBox55.TabStop = false;
+            this.pictureBox55.Tag = "Wall";
             // 
             // pictureBox56
             // 
             this.pictureBox56.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox56.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox56.BackgroundImage")));
-            this.pictureBox56.Location = new System.Drawing.Point(786, 68);
+            this.pictureBox56.Location = new System.Drawing.Point(142, 164);
             this.pictureBox56.Name = "pictureBox56";
-            this.pictureBox56.Size = new System.Drawing.Size(20, 191);
-            this.pictureBox56.TabIndex = 55;
+            this.pictureBox56.Size = new System.Drawing.Size(15, 56);
+            this.pictureBox56.TabIndex = 116;
             this.pictureBox56.TabStop = false;
+            this.pictureBox56.Tag = "Wall";
             // 
             // pictureBox57
             // 
             this.pictureBox57.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox57.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox57.BackgroundImage")));
-            this.pictureBox57.Location = new System.Drawing.Point(836, 117);
+            this.pictureBox57.Location = new System.Drawing.Point(245, 131);
             this.pictureBox57.Name = "pictureBox57";
-            this.pictureBox57.Size = new System.Drawing.Size(20, 142);
-            this.pictureBox57.TabIndex = 56;
+            this.pictureBox57.Size = new System.Drawing.Size(15, 130);
+            this.pictureBox57.TabIndex = 117;
             this.pictureBox57.TabStop = false;
+            this.pictureBox57.Tag = "Wall";
             // 
             // pictureBox58
             // 
             this.pictureBox58.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox58.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox58.BackgroundImage")));
-            this.pictureBox58.Location = new System.Drawing.Point(267, 182);
+            this.pictureBox58.Location = new System.Drawing.Point(192, 131);
             this.pictureBox58.Name = "pictureBox58";
-            this.pictureBox58.Size = new System.Drawing.Size(20, 191);
-            this.pictureBox58.TabIndex = 57;
+            this.pictureBox58.Size = new System.Drawing.Size(15, 48);
+            this.pictureBox58.TabIndex = 118;
             this.pictureBox58.TabStop = false;
+            this.pictureBox58.Tag = "Wall";
             // 
             // pictureBox59
             // 
             this.pictureBox59.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox59.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox59.BackgroundImage")));
-            this.pictureBox59.Location = new System.Drawing.Point(607, 459);
+            this.pictureBox59.Location = new System.Drawing.Point(192, 48);
             this.pictureBox59.Name = "pictureBox59";
-            this.pictureBox59.Size = new System.Drawing.Size(20, 191);
-            this.pictureBox59.TabIndex = 58;
+            this.pictureBox59.Size = new System.Drawing.Size(15, 57);
+            this.pictureBox59.TabIndex = 119;
             this.pictureBox59.TabStop = false;
+            this.pictureBox59.Tag = "Wall";
             // 
             // pictureBox60
             // 
             this.pictureBox60.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox60.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox60.BackgroundImage")));
-            this.pictureBox60.Location = new System.Drawing.Point(666, 518);
+            this.pictureBox60.Location = new System.Drawing.Point(504, 246);
             this.pictureBox60.Name = "pictureBox60";
-            this.pictureBox60.Size = new System.Drawing.Size(20, 188);
-            this.pictureBox60.TabIndex = 59;
+            this.pictureBox60.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox60.TabIndex = 120;
             this.pictureBox60.TabStop = false;
+            this.pictureBox60.Tag = "Wall";
             // 
             // pictureBox61
             // 
             this.pictureBox61.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox61.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox61.BackgroundImage")));
-            this.pictureBox61.Location = new System.Drawing.Point(729, 572);
+            this.pictureBox61.Location = new System.Drawing.Point(550, 173);
             this.pictureBox61.Name = "pictureBox61";
-            this.pictureBox61.Size = new System.Drawing.Size(20, 360);
-            this.pictureBox61.TabIndex = 60;
+            this.pictureBox61.Size = new System.Drawing.Size(15, 35);
+            this.pictureBox61.TabIndex = 121;
             this.pictureBox61.TabStop = false;
+            this.pictureBox61.Tag = "Wall";
             // 
             // pictureBox62
             // 
             this.pictureBox62.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox62.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox62.BackgroundImage")));
-            this.pictureBox62.Location = new System.Drawing.Point(551, 572);
+            this.pictureBox62.Location = new System.Drawing.Point(449, 173);
             this.pictureBox62.Name = "pictureBox62";
-            this.pictureBox62.Size = new System.Drawing.Size(20, 191);
-            this.pictureBox62.TabIndex = 61;
+            this.pictureBox62.Size = new System.Drawing.Size(15, 88);
+            this.pictureBox62.TabIndex = 122;
             this.pictureBox62.TabStop = false;
+            this.pictureBox62.Tag = "Wall";
             // 
             // pictureBox63
             // 
             this.pictureBox63.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox63.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox63.BackgroundImage")));
-            this.pictureBox63.Location = new System.Drawing.Point(437, 633);
+            this.pictureBox63.Location = new System.Drawing.Point(401, 173);
             this.pictureBox63.Name = "pictureBox63";
-            this.pictureBox63.Size = new System.Drawing.Size(20, 244);
-            this.pictureBox63.TabIndex = 62;
+            this.pictureBox63.Size = new System.Drawing.Size(15, 88);
+            this.pictureBox63.TabIndex = 123;
             this.pictureBox63.TabStop = false;
+            this.pictureBox63.Tag = "Wall";
             // 
             // pictureBox64
             // 
             this.pictureBox64.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox64.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox64.BackgroundImage")));
-            this.pictureBox64.Location = new System.Drawing.Point(151, 353);
+            this.pictureBox64.Location = new System.Drawing.Point(296, 131);
             this.pictureBox64.Name = "pictureBox64";
-            this.pictureBox64.Size = new System.Drawing.Size(20, 239);
-            this.pictureBox64.TabIndex = 63;
+            this.pictureBox64.Size = new System.Drawing.Size(15, 48);
+            this.pictureBox64.TabIndex = 124;
             this.pictureBox64.TabStop = false;
+            this.pictureBox64.Tag = "Wall";
             // 
             // pictureBox65
             // 
             this.pictureBox65.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox65.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox65.BackgroundImage")));
-            this.pictureBox65.Location = new System.Drawing.Point(494, 633);
+            this.pictureBox65.Location = new System.Drawing.Point(350, 131);
             this.pictureBox65.Name = "pictureBox65";
-            this.pictureBox65.Size = new System.Drawing.Size(20, 185);
-            this.pictureBox65.TabIndex = 64;
+            this.pictureBox65.Size = new System.Drawing.Size(15, 77);
+            this.pictureBox65.TabIndex = 125;
             this.pictureBox65.TabStop = false;
+            this.pictureBox65.Tag = "Wall";
             // 
             // pictureBox66
             // 
             this.pictureBox66.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox66.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox66.BackgroundImage")));
-            this.pictureBox66.Location = new System.Drawing.Point(666, 798);
+            this.pictureBox66.Location = new System.Drawing.Point(296, 208);
             this.pictureBox66.Name = "pictureBox66";
-            this.pictureBox66.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox66.TabIndex = 65;
+            this.pictureBox66.Size = new System.Drawing.Size(15, 91);
+            this.pictureBox66.TabIndex = 126;
             this.pictureBox66.TabStop = false;
+            this.pictureBox66.Tag = "Wall";
             // 
             // pictureBox67
             // 
             this.pictureBox67.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox67.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox67.BackgroundImage")));
-            this.pictureBox67.Location = new System.Drawing.Point(330, 458);
+            this.pictureBox67.Location = new System.Drawing.Point(350, 284);
             this.pictureBox67.Name = "pictureBox67";
-            this.pictureBox67.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox67.TabIndex = 66;
+            this.pictureBox67.Size = new System.Drawing.Size(15, 80);
+            this.pictureBox67.TabIndex = 127;
             this.pictureBox67.TabStop = false;
+            this.pictureBox67.Tag = "Wall";
             // 
             // pictureBox68
             // 
             this.pictureBox68.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox68.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox68.BackgroundImage")));
-            this.pictureBox68.Location = new System.Drawing.Point(215, 408);
+            this.pictureBox68.Location = new System.Drawing.Point(449, 284);
             this.pictureBox68.Name = "pictureBox68";
-            this.pictureBox68.Size = new System.Drawing.Size(20, 130);
-            this.pictureBox68.TabIndex = 67;
+            this.pictureBox68.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox68.TabIndex = 128;
             this.pictureBox68.TabStop = false;
+            this.pictureBox68.Tag = "Wall";
             // 
             // pictureBox69
             // 
             this.pictureBox69.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox69.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox69.BackgroundImage")));
-            this.pictureBox69.Location = new System.Drawing.Point(267, 572);
+            this.pictureBox69.Location = new System.Drawing.Point(605, 220);
             this.pictureBox69.Name = "pictureBox69";
-            this.pictureBox69.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox69.TabIndex = 68;
+            this.pictureBox69.Size = new System.Drawing.Size(15, 79);
+            this.pictureBox69.TabIndex = 129;
             this.pictureBox69.TabStop = false;
+            this.pictureBox69.Tag = "Wall";
             // 
             // pictureBox70
             // 
             this.pictureBox70.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox70.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox70.BackgroundImage")));
-            this.pictureBox70.Location = new System.Drawing.Point(330, 633);
+            this.pictureBox70.Location = new System.Drawing.Point(653, 173);
             this.pictureBox70.Name = "pictureBox70";
-            this.pictureBox70.Size = new System.Drawing.Size(20, 130);
-            this.pictureBox70.TabIndex = 69;
+            this.pictureBox70.Size = new System.Drawing.Size(15, 47);
+            this.pictureBox70.TabIndex = 130;
             this.pictureBox70.TabStop = false;
+            this.pictureBox70.Tag = "Wall";
             // 
             // pictureBox71
             // 
             this.pictureBox71.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox71.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox71.BackgroundImage")));
-            this.pictureBox71.Location = new System.Drawing.Point(267, 743);
+            this.pictureBox71.Location = new System.Drawing.Point(708, 205);
             this.pictureBox71.Name = "pictureBox71";
-            this.pictureBox71.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox71.TabIndex = 70;
+            this.pictureBox71.Size = new System.Drawing.Size(15, 94);
+            this.pictureBox71.TabIndex = 131;
             this.pictureBox71.TabStop = false;
+            this.pictureBox71.Tag = "Wall";
             // 
             // pictureBox72
             // 
             this.pictureBox72.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox72.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox72.BackgroundImage")));
-            this.pictureBox72.Location = new System.Drawing.Point(437, 239);
+            this.pictureBox72.Location = new System.Drawing.Point(504, 327);
             this.pictureBox72.Name = "pictureBox72";
-            this.pictureBox72.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox72.TabIndex = 71;
+            this.pictureBox72.Size = new System.Drawing.Size(15, 50);
+            this.pictureBox72.TabIndex = 132;
             this.pictureBox72.TabStop = false;
+            this.pictureBox72.Tag = "Wall";
             // 
             // pictureBox73
             // 
             this.pictureBox73.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox73.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox73.BackgroundImage")));
-            this.pictureBox73.Location = new System.Drawing.Point(494, 239);
+            this.pictureBox73.Location = new System.Drawing.Point(653, 284);
             this.pictureBox73.Name = "pictureBox73";
-            this.pictureBox73.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox73.TabIndex = 72;
+            this.pictureBox73.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox73.TabIndex = 133;
             this.pictureBox73.TabStop = false;
+            this.pictureBox73.Tag = "Wall";
             // 
             // pictureBox74
             // 
             this.pictureBox74.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox74.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox74.BackgroundImage")));
-            this.pictureBox74.Location = new System.Drawing.Point(559, 182);
+            this.pictureBox74.Location = new System.Drawing.Point(708, 284);
             this.pictureBox74.Name = "pictureBox74";
-            this.pictureBox74.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox74.TabIndex = 73;
+            this.pictureBox74.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox74.TabIndex = 134;
             this.pictureBox74.TabStop = false;
+            this.pictureBox74.Tag = "Wall";
             // 
             // pictureBox75
             // 
             this.pictureBox75.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox75.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox75.BackgroundImage")));
-            this.pictureBox75.Location = new System.Drawing.Point(666, 293);
+            this.pictureBox75.Location = new System.Drawing.Point(504, 131);
             this.pictureBox75.Name = "pictureBox75";
-            this.pictureBox75.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox75.TabIndex = 74;
+            this.pictureBox75.Size = new System.Drawing.Size(15, 86);
+            this.pictureBox75.TabIndex = 135;
             this.pictureBox75.TabStop = false;
+            this.pictureBox75.Tag = "Wall";
             // 
             // pictureBox76
             // 
             this.pictureBox76.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox76.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox76.BackgroundImage")));
-            this.pictureBox76.Location = new System.Drawing.Point(786, 293);
+            this.pictureBox76.Location = new System.Drawing.Point(449, 90);
             this.pictureBox76.Name = "pictureBox76";
-            this.pictureBox76.Size = new System.Drawing.Size(20, 186);
-            this.pictureBox76.TabIndex = 75;
+            this.pictureBox76.Size = new System.Drawing.Size(15, 56);
+            this.pictureBox76.TabIndex = 136;
             this.pictureBox76.TabStop = false;
+            this.pictureBox76.Tag = "Wall";
             // 
             // pictureBox77
             // 
             this.pictureBox77.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox77.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox77.BackgroundImage")));
-            this.pictureBox77.Location = new System.Drawing.Point(844, 294);
+            this.pictureBox77.Location = new System.Drawing.Point(504, 48);
             this.pictureBox77.Name = "pictureBox77";
-            this.pictureBox77.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox77.TabIndex = 76;
+            this.pictureBox77.Size = new System.Drawing.Size(15, 57);
+            this.pictureBox77.TabIndex = 137;
             this.pictureBox77.TabStop = false;
+            this.pictureBox77.Tag = "Wall";
             // 
             // pictureBox78
             // 
             this.pictureBox78.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox78.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox78.BackgroundImage")));
-            this.pictureBox78.Location = new System.Drawing.Point(386, 408);
+            this.pictureBox78.Location = new System.Drawing.Point(605, 90);
             this.pictureBox78.Name = "pictureBox78";
-            this.pictureBox78.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox78.TabIndex = 77;
+            this.pictureBox78.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox78.TabIndex = 138;
             this.pictureBox78.TabStop = false;
+            this.pictureBox78.Tag = "Wall";
             // 
             // pictureBox79
             // 
             this.pictureBox79.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox79.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox79.BackgroundImage")));
-            this.pictureBox79.Location = new System.Drawing.Point(330, 294);
+            this.pictureBox79.Location = new System.Drawing.Point(653, 93);
             this.pictureBox79.Name = "pictureBox79";
-            this.pictureBox79.Size = new System.Drawing.Size(20, 134);
-            this.pictureBox79.TabIndex = 78;
+            this.pictureBox79.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox79.TabIndex = 139;
             this.pictureBox79.TabStop = false;
+            this.pictureBox79.Tag = "Wall";
             // 
             // pictureBox80
             // 
             this.pictureBox80.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox80.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox80.BackgroundImage")));
-            this.pictureBox80.Location = new System.Drawing.Point(386, 182);
+            this.pictureBox80.Location = new System.Drawing.Point(708, 48);
             this.pictureBox80.Name = "pictureBox80";
-            this.pictureBox80.Size = new System.Drawing.Size(20, 131);
-            this.pictureBox80.TabIndex = 79;
+            this.pictureBox80.Size = new System.Drawing.Size(15, 131);
+            this.pictureBox80.TabIndex = 140;
             this.pictureBox80.TabStop = false;
+            this.pictureBox80.Tag = "Wall";
             // 
             // pictureBox81
             // 
             this.pictureBox81.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox81.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox81.BackgroundImage")));
-            this.pictureBox81.Location = new System.Drawing.Point(151, 633);
+            this.pictureBox81.Location = new System.Drawing.Point(756, 93);
             this.pictureBox81.Name = "pictureBox81";
-            this.pictureBox81.Size = new System.Drawing.Size(20, 130);
-            this.pictureBox81.TabIndex = 80;
+            this.pictureBox81.Size = new System.Drawing.Size(15, 86);
+            this.pictureBox81.TabIndex = 141;
             this.pictureBox81.TabStop = false;
+            this.pictureBox81.Tag = "Wall";
             // 
             // pictureBox82
             // 
             this.pictureBox82.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox82.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox82.BackgroundImage")));
-            this.pictureBox82.Location = new System.Drawing.Point(844, 572);
+            this.pictureBox82.Location = new System.Drawing.Point(760, 208);
             this.pictureBox82.Name = "pictureBox82";
-            this.pictureBox82.Size = new System.Drawing.Size(20, 81);
-            this.pictureBox82.TabIndex = 81;
+            this.pictureBox82.Size = new System.Drawing.Size(15, 91);
+            this.pictureBox82.TabIndex = 142;
             this.pictureBox82.TabStop = false;
+            this.pictureBox82.Tag = "Wall";
             // 
             // pictureBox83
             // 
             this.pictureBox83.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox83.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox83.BackgroundImage")));
-            this.pictureBox83.Location = new System.Drawing.Point(444, 519);
+            this.pictureBox83.Location = new System.Drawing.Point(245, 289);
             this.pictureBox83.Name = "pictureBox83";
-            this.pictureBox83.Size = new System.Drawing.Size(20, 73);
-            this.pictureBox83.TabIndex = 82;
+            this.pictureBox83.Size = new System.Drawing.Size(15, 48);
+            this.pictureBox83.TabIndex = 143;
             this.pictureBox83.TabStop = false;
-            this.pictureBox83.Click += new System.EventHandler(this.pictureBox83_Click);
+            this.pictureBox83.Tag = "Wall";
             // 
             // pictureBox84
             // 
             this.pictureBox84.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox84.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox84.BackgroundImage")));
-            this.pictureBox84.Location = new System.Drawing.Point(551, 459);
+            this.pictureBox84.Location = new System.Drawing.Point(192, 289);
             this.pictureBox84.Name = "pictureBox84";
-            this.pictureBox84.Size = new System.Drawing.Size(20, 79);
-            this.pictureBox84.TabIndex = 83;
+            this.pictureBox84.Size = new System.Drawing.Size(15, 83);
+            this.pictureBox84.TabIndex = 144;
             this.pictureBox84.TabStop = false;
+            this.pictureBox84.Tag = "Wall";
             // 
             // pictureBox85
             // 
             this.pictureBox85.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox85.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox85.BackgroundImage")));
-            this.pictureBox85.Location = new System.Drawing.Point(786, 518);
+            this.pictureBox85.Location = new System.Drawing.Point(142, 246);
             this.pictureBox85.Name = "pictureBox85";
-            this.pictureBox85.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox85.TabIndex = 84;
+            this.pictureBox85.Size = new System.Drawing.Size(15, 169);
+            this.pictureBox85.TabIndex = 145;
             this.pictureBox85.TabStop = false;
+            this.pictureBox85.Tag = "Wall";
             // 
             // pictureBox86
             // 
             this.pictureBox86.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox86.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox86.BackgroundImage")));
-            this.pictureBox86.Location = new System.Drawing.Point(786, 684);
+            this.pictureBox86.Location = new System.Drawing.Point(192, 400);
             this.pictureBox86.Name = "pictureBox86";
-            this.pictureBox86.Size = new System.Drawing.Size(20, 79);
-            this.pictureBox86.TabIndex = 85;
+            this.pictureBox86.Size = new System.Drawing.Size(15, 52);
+            this.pictureBox86.TabIndex = 146;
             this.pictureBox86.TabStop = false;
+            this.pictureBox86.Tag = "Wall";
             // 
             // pictureBox87
             // 
             this.pictureBox87.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox87.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox87.BackgroundImage")));
-            this.pictureBox87.Location = new System.Drawing.Point(551, 353);
+            this.pictureBox87.Location = new System.Drawing.Point(245, 399);
             this.pictureBox87.Name = "pictureBox87";
-            this.pictureBox87.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox87.TabIndex = 86;
+            this.pictureBox87.Size = new System.Drawing.Size(15, 68);
+            this.pictureBox87.TabIndex = 147;
             this.pictureBox87.TabStop = false;
+            this.pictureBox87.Tag = "Wall";
             // 
             // pictureBox88
             // 
             this.pictureBox88.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox88.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox88.BackgroundImage")));
-            this.pictureBox88.Location = new System.Drawing.Point(494, 408);
+            this.pictureBox88.Location = new System.Drawing.Point(296, 452);
             this.pictureBox88.Name = "pictureBox88";
-            this.pictureBox88.Size = new System.Drawing.Size(20, 71);
-            this.pictureBox88.TabIndex = 87;
+            this.pictureBox88.Size = new System.Drawing.Size(15, 56);
+            this.pictureBox88.TabIndex = 148;
             this.pictureBox88.TabStop = false;
+            this.pictureBox88.Tag = "Wall";
             // 
             // pictureBox89
             // 
             this.pictureBox89.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox89.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox89.BackgroundImage")));
-            this.pictureBox89.Location = new System.Drawing.Point(721, 408);
+            this.pictureBox89.Location = new System.Drawing.Point(401, 362);
             this.pictureBox89.Name = "pictureBox89";
-            this.pictureBox89.Size = new System.Drawing.Size(20, 71);
-            this.pictureBox89.TabIndex = 88;
+            this.pictureBox89.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox89.TabIndex = 149;
             this.pictureBox89.TabStop = false;
+            this.pictureBox89.Tag = "Wall";
             // 
             // pictureBox90
             // 
             this.pictureBox90.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox90.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox90.BackgroundImage")));
-            this.pictureBox90.Location = new System.Drawing.Point(729, 239);
+            this.pictureBox90.Location = new System.Drawing.Point(401, 458);
             this.pictureBox90.Name = "pictureBox90";
-            this.pictureBox90.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox90.TabIndex = 89;
+            this.pictureBox90.Size = new System.Drawing.Size(15, 145);
+            this.pictureBox90.TabIndex = 150;
             this.pictureBox90.TabStop = false;
+            this.pictureBox90.Tag = "Wall";
             // 
             // pictureBox91
             // 
             this.pictureBox91.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox91.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox91.BackgroundImage")));
-            this.pictureBox91.Location = new System.Drawing.Point(608, 239);
+            this.pictureBox91.Location = new System.Drawing.Point(452, 452);
             this.pictureBox91.Name = "pictureBox91";
-            this.pictureBox91.Size = new System.Drawing.Size(20, 77);
-            this.pictureBox91.TabIndex = 90;
+            this.pictureBox91.Size = new System.Drawing.Size(15, 105);
+            this.pictureBox91.TabIndex = 151;
             this.pictureBox91.TabStop = false;
+            this.pictureBox91.Tag = "Wall";
             // 
             // pictureBox92
             // 
             this.pictureBox92.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox92.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox92.BackgroundImage")));
-            this.pictureBox92.Location = new System.Drawing.Point(267, 408);
+            this.pictureBox92.Location = new System.Drawing.Point(500, 400);
             this.pictureBox92.Name = "pictureBox92";
-            this.pictureBox92.Size = new System.Drawing.Size(20, 71);
-            this.pictureBox92.TabIndex = 91;
+            this.pictureBox92.Size = new System.Drawing.Size(15, 108);
+            this.pictureBox92.TabIndex = 152;
             this.pictureBox92.TabStop = false;
+            this.pictureBox92.Tag = "Wall";
             // 
             // pictureBox93
             // 
             this.pictureBox93.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox93.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox93.BackgroundImage")));
-            this.pictureBox93.Location = new System.Drawing.Point(386, 689);
+            this.pictureBox93.Location = new System.Drawing.Point(504, 542);
             this.pictureBox93.Name = "pictureBox93";
-            this.pictureBox93.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox93.TabIndex = 92;
+            this.pictureBox93.Size = new System.Drawing.Size(15, 61);
+            this.pictureBox93.TabIndex = 153;
             this.pictureBox93.TabStop = false;
+            this.pictureBox93.Tag = "Wall";
             // 
             // pictureBox94
             // 
             this.pictureBox94.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox94.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox94.BackgroundImage")));
-            this.pictureBox94.Location = new System.Drawing.Point(330, 185);
+            this.pictureBox94.Location = new System.Drawing.Point(605, 567);
             this.pictureBox94.Name = "pictureBox94";
-            this.pictureBox94.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox94.TabIndex = 93;
+            this.pictureBox94.Size = new System.Drawing.Size(15, 74);
+            this.pictureBox94.TabIndex = 154;
             this.pictureBox94.TabStop = false;
+            this.pictureBox94.Tag = "Wall";
             // 
             // pictureBox95
             // 
             this.pictureBox95.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox95.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox95.BackgroundImage")));
-            this.pictureBox95.Location = new System.Drawing.Point(215, 182);
+            this.pictureBox95.Location = new System.Drawing.Point(659, 412);
             this.pictureBox95.Name = "pictureBox95";
-            this.pictureBox95.Size = new System.Drawing.Size(20, 77);
-            this.pictureBox95.TabIndex = 94;
+            this.pictureBox95.Size = new System.Drawing.Size(15, 229);
+            this.pictureBox95.TabIndex = 155;
             this.pictureBox95.TabStop = false;
+            this.pictureBox95.Tag = "Wall";
             // 
             // pictureBox96
             // 
             this.pictureBox96.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox96.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox96.BackgroundImage")));
-            this.pictureBox96.Location = new System.Drawing.Point(158, 239);
+            this.pictureBox96.Location = new System.Drawing.Point(554, 327);
             this.pictureBox96.Name = "pictureBox96";
-            this.pictureBox96.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox96.TabIndex = 95;
+            this.pictureBox96.Size = new System.Drawing.Size(15, 107);
+            this.pictureBox96.TabIndex = 156;
             this.pictureBox96.TabStop = false;
+            this.pictureBox96.Tag = "Wall";
             // 
             // pictureBox97
             // 
             this.pictureBox97.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox97.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox97.BackgroundImage")));
-            this.pictureBox97.Location = new System.Drawing.Point(92, 408);
+            this.pictureBox97.Location = new System.Drawing.Point(605, 362);
             this.pictureBox97.Name = "pictureBox97";
-            this.pictureBox97.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox97.TabIndex = 96;
+            this.pictureBox97.Size = new System.Drawing.Size(15, 116);
+            this.pictureBox97.TabIndex = 157;
             this.pictureBox97.TabStop = false;
+            this.pictureBox97.Tag = "Wall";
             // 
             // pictureBox98
             // 
             this.pictureBox98.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox98.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox98.BackgroundImage")));
-            this.pictureBox98.Location = new System.Drawing.Point(92, 518);
+            this.pictureBox98.Location = new System.Drawing.Point(708, 362);
             this.pictureBox98.Name = "pictureBox98";
-            this.pictureBox98.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox98.TabIndex = 97;
+            this.pictureBox98.Size = new System.Drawing.Size(15, 42);
+            this.pictureBox98.TabIndex = 158;
             this.pictureBox98.TabStop = false;
+            this.pictureBox98.Tag = "Wall";
             // 
             // pictureBox99
             // 
             this.pictureBox99.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox99.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox99.BackgroundImage")));
-            this.pictureBox99.Location = new System.Drawing.Point(215, 572);
+            this.pictureBox99.Location = new System.Drawing.Point(756, 412);
             this.pictureBox99.Name = "pictureBox99";
-            this.pictureBox99.Size = new System.Drawing.Size(20, 81);
-            this.pictureBox99.TabIndex = 98;
+            this.pictureBox99.Size = new System.Drawing.Size(15, 41);
+            this.pictureBox99.TabIndex = 159;
             this.pictureBox99.TabStop = false;
+            this.pictureBox99.Tag = "Wall";
             // 
             // pictureBox100
             // 
             this.pictureBox100.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox100.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox100.BackgroundImage")));
-            this.pictureBox100.Location = new System.Drawing.Point(92, 633);
+            this.pictureBox100.Location = new System.Drawing.Point(806, 48);
             this.pictureBox100.Name = "pictureBox100";
-            this.pictureBox100.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox100.TabIndex = 99;
+            this.pictureBox100.Size = new System.Drawing.Size(15, 593);
+            this.pictureBox100.TabIndex = 160;
             this.pictureBox100.TabStop = false;
+            this.pictureBox100.Tag = "Wall";
             // 
             // pictureBox101
             // 
             this.pictureBox101.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox101.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox101.BackgroundImage")));
-            this.pictureBox101.Location = new System.Drawing.Point(494, 130);
+            this.pictureBox101.Location = new System.Drawing.Point(43, 52);
             this.pictureBox101.Name = "pictureBox101";
-            this.pictureBox101.Size = new System.Drawing.Size(20, 72);
-            this.pictureBox101.TabIndex = 100;
+            this.pictureBox101.Size = new System.Drawing.Size(15, 589);
+            this.pictureBox101.TabIndex = 161;
             this.pictureBox101.TabStop = false;
+            this.pictureBox101.Tag = "Wall";
             // 
             // pictureBox102
             // 
             this.pictureBox102.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox102.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox102.BackgroundImage")));
-            this.pictureBox102.Location = new System.Drawing.Point(558, 76);
+            this.pictureBox102.Location = new System.Drawing.Point(296, 588);
             this.pictureBox102.Name = "pictureBox102";
-            this.pictureBox102.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox102.TabIndex = 101;
+            this.pictureBox102.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox102.TabIndex = 162;
             this.pictureBox102.TabStop = false;
+            this.pictureBox102.Tag = "Wall";
             // 
             // pictureBox103
             // 
             this.pictureBox103.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox103.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox103.BackgroundImage")));
-            this.pictureBox103.Location = new System.Drawing.Point(672, 128);
+            this.pictureBox103.Location = new System.Drawing.Point(245, 504);
             this.pictureBox103.Name = "pictureBox103";
-            this.pictureBox103.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox103.TabIndex = 102;
+            this.pictureBox103.Size = new System.Drawing.Size(15, 99);
+            this.pictureBox103.TabIndex = 163;
             this.pictureBox103.TabStop = false;
+            this.pictureBox103.Tag = "Wall";
             // 
             // pictureBox104
             // 
             this.pictureBox104.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox104.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox104.BackgroundImage")));
-            this.pictureBox104.Location = new System.Drawing.Point(721, 128);
+            this.pictureBox104.Location = new System.Drawing.Point(142, 438);
             this.pictureBox104.Name = "pictureBox104";
-            this.pictureBox104.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox104.TabIndex = 103;
+            this.pictureBox104.Size = new System.Drawing.Size(15, 81);
+            this.pictureBox104.TabIndex = 164;
             this.pictureBox104.TabStop = false;
+            this.pictureBox104.Tag = "Wall";
             // 
             // pictureBox105
             // 
             this.pictureBox105.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox105.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox105.BackgroundImage")));
-            this.pictureBox105.Location = new System.Drawing.Point(216, 76);
+            this.pictureBox105.Location = new System.Drawing.Point(88, 437);
             this.pictureBox105.Name = "pictureBox105";
-            this.pictureBox105.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox105.TabIndex = 104;
+            this.pictureBox105.Size = new System.Drawing.Size(15, 41);
+            this.pictureBox105.TabIndex = 165;
             this.pictureBox105.TabStop = false;
+            this.pictureBox105.Tag = "Wall";
             // 
             // pictureBox106
             // 
             this.pictureBox106.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox106.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox106.BackgroundImage")));
-            this.pictureBox106.Location = new System.Drawing.Point(608, 743);
+            this.pictureBox106.Location = new System.Drawing.Point(88, 284);
             this.pictureBox106.Name = "pictureBox106";
-            this.pictureBox106.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox106.TabIndex = 105;
+            this.pictureBox106.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox106.TabIndex = 166;
             this.pictureBox106.TabStop = false;
+            this.pictureBox106.Tag = "Wall";
             // 
             // pictureBox107
             // 
             this.pictureBox107.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox107.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox107.BackgroundImage")));
-            this.pictureBox107.Location = new System.Drawing.Point(551, 803);
+            this.pictureBox107.Location = new System.Drawing.Point(94, 362);
             this.pictureBox107.Name = "pictureBox107";
-            this.pictureBox107.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox107.TabIndex = 106;
+            this.pictureBox107.Size = new System.Drawing.Size(15, 53);
+            this.pictureBox107.TabIndex = 167;
             this.pictureBox107.TabStop = false;
+            this.pictureBox107.Tag = "Wall";
             // 
             // pictureBox108
             // 
             this.pictureBox108.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pictureBox108.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox108.BackgroundImage")));
-            this.pictureBox108.Location = new System.Drawing.Point(330, 857);
+            this.pictureBox108.Location = new System.Drawing.Point(708, 476);
             this.pictureBox108.Name = "pictureBox108";
-            this.pictureBox108.Size = new System.Drawing.Size(20, 74);
-            this.pictureBox108.TabIndex = 107;
+            this.pictureBox108.Size = new System.Drawing.Size(15, 43);
+            this.pictureBox108.TabIndex = 168;
             this.pictureBox108.TabStop = false;
+            this.pictureBox108.Tag = "Wall";
+            // 
+            // heart3
+            // 
+            this.heart3.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart3.BackColor = System.Drawing.Color.Transparent;
+            this.heart3.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart3.Location = new System.Drawing.Point(417, 7);
+            this.heart3.Name = "heart3";
+            this.heart3.Size = new System.Drawing.Size(35, 35);
+            this.heart3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart3.TabIndex = 172;
+            this.heart3.TabStop = false;
+            // 
+            // heart2
+            // 
+            this.heart2.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart2.BackColor = System.Drawing.Color.Transparent;
+            this.heart2.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart2.Location = new System.Drawing.Point(376, 7);
+            this.heart2.Name = "heart2";
+            this.heart2.Size = new System.Drawing.Size(35, 35);
+            this.heart2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart2.TabIndex = 171;
+            this.heart2.TabStop = false;
+            // 
+            // heart1
+            // 
+            this.heart1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart1.BackColor = System.Drawing.Color.Transparent;
+            this.heart1.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart1.Location = new System.Drawing.Point(335, 7);
+            this.heart1.Name = "heart1";
+            this.heart1.Size = new System.Drawing.Size(35, 35);
+            this.heart1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart1.TabIndex = 170;
+            this.heart1.TabStop = false;
             // 
             // pictureBox109
             // 
             this.pictureBox109.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox109.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox109.BackgroundImage")));
-            this.pictureBox109.Location = new System.Drawing.Point(102, 857);
+            this.pictureBox109.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox109.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.next_room_entrance;
+            this.pictureBox109.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox109.Location = new System.Drawing.Point(64, 69);
             this.pictureBox109.Name = "pictureBox109";
-            this.pictureBox109.Size = new System.Drawing.Size(185, 20);
-            this.pictureBox109.TabIndex = 108;
+            this.pictureBox109.Size = new System.Drawing.Size(39, 45);
+            this.pictureBox109.TabIndex = 173;
             this.pictureBox109.TabStop = false;
+            this.pictureBox109.Tag = "Wall";
             // 
             // pictureBox110
             // 
             this.pictureBox110.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox110.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox110.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.next_room_entrance;
-            this.pictureBox110.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox110.Location = new System.Drawing.Point(70, 94);
+            this.pictureBox110.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox110.BackgroundImage")));
+            this.pictureBox110.Location = new System.Drawing.Point(43, 48);
             this.pictureBox110.Name = "pictureBox110";
-            this.pictureBox110.Size = new System.Drawing.Size(72, 79);
-            this.pictureBox110.TabIndex = 109;
+            this.pictureBox110.Size = new System.Drawing.Size(73, 66);
+            this.pictureBox110.TabIndex = 174;
             this.pictureBox110.TabStop = false;
+            this.pictureBox110.Tag = "Wall";
             // 
-            // pictureBox111
+            // R2_Entry
             // 
-            this.pictureBox111.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox111.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox111.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Treasure_chest;
-            this.pictureBox111.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox111.Location = new System.Drawing.Point(775, 803);
-            this.pictureBox111.Name = "pictureBox111";
-            this.pictureBox111.Size = new System.Drawing.Size(109, 103);
-            this.pictureBox111.TabIndex = 110;
-            this.pictureBox111.TabStop = false;
+            this.R2_Entry.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.R2_Entry.BackColor = System.Drawing.Color.Transparent;
+            this.R2_Entry.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Treasure_chest;
+            this.R2_Entry.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.R2_Entry.Location = new System.Drawing.Point(735, 560);
+            this.R2_Entry.Name = "R2_Entry";
+            this.R2_Entry.Size = new System.Drawing.Size(65, 65);
+            this.R2_Entry.TabIndex = 175;
+            this.R2_Entry.TabStop = false;
+            this.R2_Entry.Tag = "YouWon";
             // 
-            // pictureBox112
+            // Player
             // 
-            this.pictureBox112.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox112.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox112.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Player;
-            this.pictureBox112.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox112.Location = new System.Drawing.Point(92, 179);
-            this.pictureBox112.Name = "pictureBox112";
-            this.pictureBox112.Size = new System.Drawing.Size(30, 35);
-            this.pictureBox112.TabIndex = 111;
-            this.pictureBox112.TabStop = false;
+            this.Player.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.Player.BackColor = System.Drawing.Color.Transparent;
+            this.Player.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Player;
+            this.Player.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.Player.Location = new System.Drawing.Point(64, 120);
+            this.Player.Name = "Player";
+            this.Player.Size = new System.Drawing.Size(15, 20);
+            this.Player.TabIndex = 176;
+            this.Player.TabStop = false;
+            // 
+            // heart5
+            // 
+            this.heart5.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart5.BackColor = System.Drawing.Color.Transparent;
+            this.heart5.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart5.Location = new System.Drawing.Point(499, 7);
+            this.heart5.Name = "heart5";
+            this.heart5.Size = new System.Drawing.Size(35, 35);
+            this.heart5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart5.TabIndex = 178;
+            this.heart5.TabStop = false;
+            // 
+            // heart4
+            // 
+            this.heart4.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.heart4.BackColor = System.Drawing.Color.Transparent;
+            this.heart4.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.pixel_heart;
+            this.heart4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.heart4.Location = new System.Drawing.Point(458, 7);
+            this.heart4.Name = "heart4";
+            this.heart4.Size = new System.Drawing.Size(35, 35);
+            this.heart4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.heart4.TabIndex = 177;
+            this.heart4.TabStop = false;
+            // 
+            // InvincibleTimer
+            // 
+            this.InvincibleTimer.Interval = 1000;
+            this.InvincibleTimer.Tick += new System.EventHandler(this.InvincibleTimer_Tick);
             // 
             // R4
             // 
@@ -1388,16 +1567,18 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Room_4_BG;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(982, 953);
-            this.Controls.Add(this.pictureBox112);
-            this.Controls.Add(this.pictureBox111);
-            this.Controls.Add(this.pictureBox110);
+            this.ClientSize = new System.Drawing.Size(882, 653);
+            this.Controls.Add(this.heart5);
+            this.Controls.Add(this.heart4);
+            this.Controls.Add(this.Player);
+            this.Controls.Add(this.R2_Entry);
             this.Controls.Add(this.pictureBox109);
+            this.Controls.Add(this.heart3);
+            this.Controls.Add(this.heart2);
+            this.Controls.Add(this.heart1);
             this.Controls.Add(this.pictureBox108);
-            this.Controls.Add(this.pictureBox50);
             this.Controls.Add(this.pictureBox107);
             this.Controls.Add(this.pictureBox106);
-            this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.pictureBox105);
             this.Controls.Add(this.pictureBox104);
             this.Controls.Add(this.pictureBox103);
@@ -1452,7 +1633,7 @@
             this.Controls.Add(this.pictureBox54);
             this.Controls.Add(this.pictureBox53);
             this.Controls.Add(this.pictureBox52);
-            this.Controls.Add(this.pictureBox51);
+            this.Controls.Add(this.pictureBox50);
             this.Controls.Add(this.pictureBox49);
             this.Controls.Add(this.pictureBox48);
             this.Controls.Add(this.pictureBox47);
@@ -1469,7 +1650,6 @@
             this.Controls.Add(this.pictureBox36);
             this.Controls.Add(this.pictureBox35);
             this.Controls.Add(this.pictureBox34);
-            this.Controls.Add(this.pictureBox33);
             this.Controls.Add(this.pictureBox32);
             this.Controls.Add(this.pictureBox31);
             this.Controls.Add(this.pictureBox30);
@@ -1501,9 +1681,16 @@
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.pictureBox33);
+            this.Controls.Add(this.pictureBox110);
             this.DoubleBuffered = true;
+            this.KeyPreview = true;
             this.Name = "R4";
             this.Text = "Room 4";
+            this.Load += new System.EventHandler(this.R4_Load);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.R4_KeyDown);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox33)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
@@ -1536,7 +1723,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox30)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox31)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox32)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox33)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox34)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox35)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox36)).EndInit();
@@ -1554,7 +1740,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox48)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox49)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox50)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox51)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox52)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox53)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox54)).EndInit();
@@ -1612,16 +1797,22 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox106)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox107)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox108)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox109)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox110)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox111)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox112)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.R2_Entry)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Player)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.heart4)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
+        private System.Windows.Forms.PictureBox pictureBox33;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.PictureBox pictureBox3;
@@ -1654,7 +1845,6 @@
         private System.Windows.Forms.PictureBox pictureBox30;
         private System.Windows.Forms.PictureBox pictureBox31;
         private System.Windows.Forms.PictureBox pictureBox32;
-        private System.Windows.Forms.PictureBox pictureBox33;
         private System.Windows.Forms.PictureBox pictureBox34;
         private System.Windows.Forms.PictureBox pictureBox35;
         private System.Windows.Forms.PictureBox pictureBox36;
@@ -1672,7 +1862,6 @@
         private System.Windows.Forms.PictureBox pictureBox48;
         private System.Windows.Forms.PictureBox pictureBox49;
         private System.Windows.Forms.PictureBox pictureBox50;
-        private System.Windows.Forms.PictureBox pictureBox51;
         private System.Windows.Forms.PictureBox pictureBox52;
         private System.Windows.Forms.PictureBox pictureBox53;
         private System.Windows.Forms.PictureBox pictureBox54;
@@ -1730,9 +1919,15 @@
         private System.Windows.Forms.PictureBox pictureBox106;
         private System.Windows.Forms.PictureBox pictureBox107;
         private System.Windows.Forms.PictureBox pictureBox108;
+        private System.Windows.Forms.PictureBox heart3;
+        private System.Windows.Forms.PictureBox heart2;
+        private System.Windows.Forms.PictureBox heart1;
         private System.Windows.Forms.PictureBox pictureBox109;
         private System.Windows.Forms.PictureBox pictureBox110;
-        private System.Windows.Forms.PictureBox pictureBox111;
-        private System.Windows.Forms.PictureBox pictureBox112;
+        private System.Windows.Forms.PictureBox R2_Entry;
+        private System.Windows.Forms.PictureBox Player;
+        private System.Windows.Forms.PictureBox heart5;
+        private System.Windows.Forms.PictureBox heart4;
+        private System.Windows.Forms.Timer InvincibleTimer;
     }
 }

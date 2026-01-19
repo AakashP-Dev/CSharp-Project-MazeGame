@@ -39,9 +39,9 @@
             this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox1.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Game_Title;
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(112, 51);
+            this.pictureBox1.Location = new System.Drawing.Point(237, 40);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(785, 182);
+            this.pictureBox1.Size = new System.Drawing.Size(421, 87);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
@@ -52,11 +52,11 @@
             this.EnterBtn.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.button_bg;
             this.EnterBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.EnterBtn.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.EnterBtn.Font = new System.Drawing.Font("Poor Richard", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.EnterBtn.Font = new System.Drawing.Font("Poor Richard", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.EnterBtn.ForeColor = System.Drawing.Color.Khaki;
-            this.EnterBtn.Location = new System.Drawing.Point(404, 799);
+            this.EnterBtn.Location = new System.Drawing.Point(338, 517);
             this.EnterBtn.Name = "EnterBtn";
-            this.EnterBtn.Size = new System.Drawing.Size(221, 107);
+            this.EnterBtn.Size = new System.Drawing.Size(199, 89);
             this.EnterBtn.TabIndex = 1;
             this.EnterBtn.Text = "Enter";
             this.EnterBtn.UseVisualStyleBackColor = false;
@@ -67,7 +67,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Main_Interface_BG;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(982, 953);
+            this.ClientSize = new System.Drawing.Size(882, 653);
             this.Controls.Add(this.EnterBtn);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Home_Page";

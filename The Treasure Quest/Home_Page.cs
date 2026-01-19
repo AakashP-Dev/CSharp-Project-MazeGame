@@ -19,7 +19,7 @@ namespace The_Treasure_Quest
 
         private void Home_Page_Load(object sender, EventArgs e)
         {
-
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         private void EnterBtn_Click_(object sender, EventArgs e)

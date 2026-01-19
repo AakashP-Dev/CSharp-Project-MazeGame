@@ -12,7 +12,8 @@ namespace The_Treasure_Quest
 {
     public partial class R1 : Form
     {
-        int lives = 3;
+        bool isInvincible = false;
+        int lives = 5;
 
         public R1()
         {
@@ -43,7 +44,9 @@ namespace The_Treasure_Quest
         private void LoseLife()
         {
             lives--;
-            if (lives == 2) heart3.Visible = false;
+            if (lives == 4) heart5.Visible = false;
+            else if (lives == 3) heart4.Visible = false;
+            else if (lives == 2) heart3.Visible = false;
             else if (lives == 1) heart2.Visible = false;
             else if (lives == 0)
             {
@@ -74,7 +77,7 @@ namespace The_Treasure_Quest
                         this.KeyPreview = false;
 
                         MessageBox.Show("Room 1 Complete! Onward to the next challenge.");
-                        R2 level2 = new R2();
+                        R2 level2 = new R2(this.lives);
                         level2.Show();
                         this.Hide();
 
@@ -98,9 +101,21 @@ namespace The_Treasure_Quest
             if (isTouchingWall())
             {
                 Player.Location = new Point(x, y);
-                LoseLife();
+                if (!isInvincible) {
+                    LoseLife();
+                    isInvincible = true;
+                    Player.BackColor = Color.Red;
+                    InvincibleTimer.Start();
+                }
             }
             CheckForWin();
+        }
+
+        private void InvincibleTimer_Tick(object sender, EventArgs e)
+        {
+            isInvincible = false;
+            Player.BackColor = Color.Transparent; // Back to normal
+            InvincibleTimer.Stop();
         }
     }
 }
