@@ -12,3 +12,20 @@ G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.cspr
 G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.CoreCompileInputs.cache
 G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.exe
 G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.pdb
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.exe.config
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.exe
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.pdb
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.AssemblyReference.cache
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.Home_Page.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.Properties.Resources.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.R1.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.R2.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.R3.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.R4.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.GenerateResource.cache
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.CoreCompileInputs.cache
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The Treasure Quest.exe
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The Treasure Quest.pdb
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.LoginForm.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.PasswordForm.resources
+C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.PlayerListForm.resources

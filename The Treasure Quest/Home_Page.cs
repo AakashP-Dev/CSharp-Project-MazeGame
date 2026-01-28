@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+using System.Configuration;
 
 namespace The_Treasure_Quest
 {
@@ -24,9 +26,21 @@ namespace The_Treasure_Quest
 
         private void EnterBtn_Click_(object sender, EventArgs e)
         {
-            R1 level1 = new R1();
-            level1.Show();
+            LoginForm LoginPage = new LoginForm();
+            LoginPage.Show();
             this.Hide();
         }
+        private void btnEnter_Click(object sender, EventArgs e)
+        {
+            LoginForm login = new LoginForm();
+            login.ShowDialog();
+        }
+        private void btnAlreadyPlayed_Click(object sender, EventArgs e)
+        {
+            PlayerListForm plf = new PlayerListForm();
+            plf.Show();
+            this.Hide();
+        }
+
     }
 }
