@@ -1,17 +1,3 @@
-G:\C# Practicals\C# project\The Treasure Quest\bin\Debug\The Treasure Quest.exe.config
-G:\C# Practicals\C# project\The Treasure Quest\bin\Debug\The Treasure Quest.exe
-G:\C# Practicals\C# project\The Treasure Quest\bin\Debug\The Treasure Quest.pdb
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.AssemblyReference.cache
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.Home_Page.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.Properties.Resources.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R1.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R2.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R3.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R4.resources
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.GenerateResource.cache
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.CoreCompileInputs.cache
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.exe
-G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.pdb
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.exe.config
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.exe
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\bin\Debug\The Treasure Quest.pdb
@@ -29,3 +15,16 @@ C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\Th
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.LoginForm.resources
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.PasswordForm.resources
 C:\Users\Hp\source\repos\CSharp-Project-MazeGame\The Treasure Quest\obj\Debug\The_Treasure_Quest.PlayerListForm.resources
+G:\C# Practicals\C# project\The Treasure Quest\bin\Debug\The Treasure Quest.exe
+G:\C# Practicals\C# project\The Treasure Quest\bin\Debug\The Treasure Quest.pdb
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.AssemblyReference.cache
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.Home_Page.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.Properties.Resources.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R1.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R2.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R3.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The_Treasure_Quest.R4.resources
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.GenerateResource.cache
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.csproj.CoreCompileInputs.cache
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.exe
+G:\C# Practicals\C# project\The Treasure Quest\obj\Debug\The Treasure Quest.pdb

@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -13,11 +14,9 @@ namespace The_Treasure_Quest
     public partial class R3 : Form
     {
         bool isInvincible = false;
-        int CurrentLives;
-        public R3(int LivesFromPrevious)
+        public R3()
         {
             InitializeComponent();
-            this.CurrentLives = LivesFromPrevious;
         }
 
         private void R3_Load(object sender, EventArgs e)
@@ -27,22 +26,22 @@ namespace The_Treasure_Quest
 
         private void UpdateHeartUI()
         {
-            if (CurrentLives == 4)
+            if (GameData.CurrentLives == 4)
             {
                 heart5.Visible = false;
             }
-            else if (CurrentLives == 3)
+            else if (GameData.CurrentLives == 3)
             {
                 heart5.Visible = false;
                 heart4.Visible = false;
             }
-            else if (CurrentLives == 2)
+            else if (GameData.CurrentLives == 2)
             {
                 heart5.Visible = false;
                 heart4.Visible = false;
                 heart3.Visible = false;
             }
-            else if (CurrentLives == 1)
+            else if (GameData.CurrentLives == 1)
             {
                 heart5.Visible = false;
                 heart4.Visible = false;
@@ -69,12 +68,12 @@ namespace The_Treasure_Quest
 
         private void LoseLife()
         {
-            CurrentLives--;
-            if (CurrentLives == 4) heart5.Visible = false;
-            else if (CurrentLives == 3) heart4.Visible = false;
-            else if (CurrentLives == 2) heart3.Visible = false;
-            else if (CurrentLives == 1) heart2.Visible = false;
-            else if (CurrentLives == 0)
+            GameData.CurrentLives--;
+            if (GameData.CurrentLives == 4) heart5.Visible = false;
+            else if (GameData.CurrentLives == 3) heart4.Visible = false;
+            else if (GameData.CurrentLives == 2) heart3.Visible = false;
+            else if (GameData.CurrentLives == 1) heart2.Visible = false;
+            else if (GameData.CurrentLives == 0)
             {
                 heart1.Visible = false;
                 GameOver();
@@ -84,7 +83,7 @@ namespace The_Treasure_Quest
         private void GameOver()
         {
             this.KeyPreview = false;
-
+            UpdatePlayerHistory("Lost", 3);
             MessageBox.Show("The Dungeon has claimed another soul... GAME OVER.");
             Home_Page home = new Home_Page();
             home.Show();
@@ -95,7 +94,6 @@ namespace The_Treasure_Quest
         {
             foreach (Control x in this.Controls)
             {
-                // Look for the item tagged "goal"
                 if (x is PictureBox && (string)x.Tag == "YouWon")
                 {
                     if (Player.Bounds.IntersectsWith(x.Bounds))
@@ -103,7 +101,7 @@ namespace The_Treasure_Quest
                         this.KeyPreview = false;
 
                         MessageBox.Show("Room 3 Complete! Onward to the next challenge.");
-                        R4 level4 = new R4(this.CurrentLives);
+                        R4 level4 = new R4();
                         level4.Show();
                         this.Hide();
 
@@ -143,6 +141,41 @@ namespace The_Treasure_Quest
             isInvincible = false;
             Player.BackColor = Color.Transparent;
             InvincibleTimer.Stop();
+        }
+
+        private void Timer_Tick(object sender, EventArgs e)
+        {
+            lblTimer.Text = "Time: " + GameData.GetElapsedSeconds() + "s";
+        }
+        private void UpdatePlayerHistory(string status, int roomNum)
+        {
+            string connString = @"Data Source=AAKASH-LOQ-LAPT\SQLEXPRESS; Initial Catalog=MazeDB; Integrated Security=True;";
+
+            using (SqlConnection conn = new SqlConnection(connString))
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"INSERT INTO GameHistory 
+                          (PlayerName, DateAndTimeOfPlaying, TimeTakenInSeconds, GameStatus, RoomReached, HeartsAtEnd) 
+                          VALUES (@name, GETDATE(), @time, @status, @room, @hearts)";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@name", GameData.CurrentPlayerName);
+                        cmd.Parameters.AddWithValue("@time", GameData.GetElapsedSeconds());
+                        cmd.Parameters.AddWithValue("@status", status);
+                        cmd.Parameters.AddWithValue("@room", roomNum);
+                        cmd.Parameters.AddWithValue("@hearts", GameData.CurrentLives);
+
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("History Update Failed: " + ex.Message);
+                }
+            }
         }
     }
 }

@@ -147,6 +147,8 @@
             this.heart5 = new System.Windows.Forms.PictureBox();
             this.heart4 = new System.Windows.Forms.PictureBox();
             this.InvincibleTimer = new System.Windows.Forms.Timer(this.components);
+            this.lblTimer = new System.Windows.Forms.Label();
+            this.Timer = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox33)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -1085,7 +1087,7 @@
             this.pictureBox76.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox76.BackgroundImage")));
             this.pictureBox76.Location = new System.Drawing.Point(449, 90);
             this.pictureBox76.Name = "pictureBox76";
-            this.pictureBox76.Size = new System.Drawing.Size(15, 56);
+            this.pictureBox76.Size = new System.Drawing.Size(15, 53);
             this.pictureBox76.TabIndex = 136;
             this.pictureBox76.TabStop = false;
             this.pictureBox76.Tag = "Wall";
@@ -1561,6 +1563,26 @@
             this.InvincibleTimer.Interval = 1000;
             this.InvincibleTimer.Tick += new System.EventHandler(this.InvincibleTimer_Tick);
             // 
+            // lblTimer
+            // 
+            this.lblTimer.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblTimer.AutoSize = true;
+            this.lblTimer.BackColor = System.Drawing.Color.Transparent;
+            this.lblTimer.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lblTimer.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTimer.ForeColor = System.Drawing.Color.Gold;
+            this.lblTimer.Location = new System.Drawing.Point(659, 7);
+            this.lblTimer.Name = "lblTimer";
+            this.lblTimer.Size = new System.Drawing.Size(99, 40);
+            this.lblTimer.TabIndex = 179;
+            this.lblTimer.Text = "Time:";
+            // 
+            // Timer
+            // 
+            this.Timer.Enabled = true;
+            this.Timer.Interval = 1000;
+            this.Timer.Tick += new System.EventHandler(this.Timer_Tick);
+            // 
             // R4
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -1568,6 +1590,7 @@
             this.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Room_4_BG;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(882, 653);
+            this.Controls.Add(this.lblTimer);
             this.Controls.Add(this.heart5);
             this.Controls.Add(this.heart4);
             this.Controls.Add(this.Player);
@@ -1807,6 +1830,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.heart5)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.heart4)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -1929,5 +1953,7 @@
         private System.Windows.Forms.PictureBox heart5;
         private System.Windows.Forms.PictureBox heart4;
         private System.Windows.Forms.Timer InvincibleTimer;
+        private System.Windows.Forms.Label lblTimer;
+        private System.Windows.Forms.Timer Timer;
     }
 }

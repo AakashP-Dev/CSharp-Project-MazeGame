@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -13,7 +14,6 @@ namespace The_Treasure_Quest
     public partial class R1 : Form
     {
         bool isInvincible = false;
-        int lives = 5;
 
         public R1()
         {
@@ -43,12 +43,12 @@ namespace The_Treasure_Quest
 
         private void LoseLife()
         {
-            lives--;
-            if (lives == 4) heart5.Visible = false;
-            else if (lives == 3) heart4.Visible = false;
-            else if (lives == 2) heart3.Visible = false;
-            else if (lives == 1) heart2.Visible = false;
-            else if (lives == 0)
+            GameData.CurrentLives--;
+            if (GameData.CurrentLives == 4) heart5.Visible = false;
+            else if (GameData.CurrentLives == 3) heart4.Visible = false;
+            else if (GameData.CurrentLives == 2) heart3.Visible = false;
+            else if (GameData.CurrentLives == 1) heart2.Visible = false;
+            else if (GameData.CurrentLives == 0)
             {
                 heart1.Visible = false;
                 GameOver();
@@ -58,7 +58,7 @@ namespace The_Treasure_Quest
         private void GameOver()
         {
             this.KeyPreview = false;
-
+            UpdatePlayerHistory("Lost", 1);
             MessageBox.Show("The Dungeon has claimed another soul... GAME OVER.");
             Home_Page home = new Home_Page();
             home.Show();
@@ -77,7 +77,7 @@ namespace The_Treasure_Quest
                         this.KeyPreview = false;
 
                         MessageBox.Show("Room 1 Complete! Onward to the next challenge.");
-                        R2 level2 = new R2(this.lives);
+                        R2 level2 = new R2();
                         level2.Show();
                         this.Hide();
 
@@ -114,8 +114,44 @@ namespace The_Treasure_Quest
         private void InvincibleTimer_Tick(object sender, EventArgs e)
         {
             isInvincible = false;
-            Player.BackColor = Color.Transparent; // Back to normal
+            Player.BackColor = Color.Transparent;
             InvincibleTimer.Stop();
+        }
+
+        private void Timer_Tick(object sender, EventArgs e)
+        {
+            lblTimer.Text = "Time: " + GameData.GetElapsedSeconds() + "s";
+        }
+
+        private void UpdatePlayerHistory(string status, int roomNum)
+        {
+            string connString = @"Data Source=AAKASH-LOQ-LAPT\SQLEXPRESS; Initial Catalog=MazeDB; Integrated Security=True;";
+
+            using (SqlConnection conn = new SqlConnection(connString))
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = @"INSERT INTO GameHistory 
+                          (PlayerName, DateAndTimeOfPlaying, TimeTakenInSeconds, GameStatus, RoomReached, HeartsAtEnd) 
+                          VALUES (@name, GETDATE(), @time, @status, @room, @hearts)";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@name", GameData.CurrentPlayerName);
+                        cmd.Parameters.AddWithValue("@time", GameData.GetElapsedSeconds());
+                        cmd.Parameters.AddWithValue("@status", status);
+                        cmd.Parameters.AddWithValue("@room", roomNum);
+                        cmd.Parameters.AddWithValue("@hearts", GameData.CurrentLives);
+
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("History Update Failed: " + ex.Message);
+                }
+            }
         }
     }
 }
