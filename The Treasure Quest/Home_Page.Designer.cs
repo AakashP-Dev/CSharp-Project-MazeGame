@@ -37,12 +37,14 @@
             this.btnLogin_AP = new System.Windows.Forms.Button();
             this.pnlAlreadyPlayed = new System.Windows.Forms.Panel();
             this.playerList = new System.Windows.Forms.ComboBox();
+            this.BtnClose_AP = new System.Windows.Forms.Button();
             this.txtPlayerName_NP = new System.Windows.Forms.TextBox();
             this.pnlNewPlayer = new System.Windows.Forms.Panel();
+            this.BtnClose_NP = new System.Windows.Forms.Button();
             this.btnLogin_NP = new System.Windows.Forms.Button();
             this.txtPassword_NP = new System.Windows.Forms.TextBox();
-            this.BtnClose_NP = new System.Windows.Forms.Button();
-            this.BtnClose_AP = new System.Windows.Forms.Button();
+            this.lblTimer = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.pnlAlreadyPlayed.SuspendLayout();
             this.pnlNewPlayer.SuspendLayout();
@@ -160,11 +162,12 @@
             this.pnlAlreadyPlayed.BackColor = System.Drawing.Color.Transparent;
             this.pnlAlreadyPlayed.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Option_Board_bg;
             this.pnlAlreadyPlayed.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pnlAlreadyPlayed.Controls.Add(this.label1);
             this.pnlAlreadyPlayed.Controls.Add(this.playerList);
             this.pnlAlreadyPlayed.Controls.Add(this.btnLogin_AP);
             this.pnlAlreadyPlayed.Controls.Add(this.txtPassword_AP);
             this.pnlAlreadyPlayed.Controls.Add(this.BtnClose_AP);
-            this.pnlAlreadyPlayed.Location = new System.Drawing.Point(76, 133);
+            this.pnlAlreadyPlayed.Location = new System.Drawing.Point(76, 136);
             this.pnlAlreadyPlayed.Name = "pnlAlreadyPlayed";
             this.pnlAlreadyPlayed.Size = new System.Drawing.Size(737, 490);
             this.pnlAlreadyPlayed.TabIndex = 4;
@@ -178,6 +181,23 @@
             this.playerList.Name = "playerList";
             this.playerList.Size = new System.Drawing.Size(259, 24);
             this.playerList.TabIndex = 7;
+            // 
+            // BtnClose_AP
+            // 
+            this.BtnClose_AP.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.BtnClose_AP.BackColor = System.Drawing.Color.Transparent;
+            this.BtnClose_AP.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.button_bg;
+            this.BtnClose_AP.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.BtnClose_AP.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.BtnClose_AP.Font = new System.Drawing.Font("Poor Richard", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnClose_AP.ForeColor = System.Drawing.Color.Khaki;
+            this.BtnClose_AP.Location = new System.Drawing.Point(258, 350);
+            this.BtnClose_AP.Name = "BtnClose_AP";
+            this.BtnClose_AP.Size = new System.Drawing.Size(199, 89);
+            this.BtnClose_AP.TabIndex = 9;
+            this.BtnClose_AP.Text = "Close";
+            this.BtnClose_AP.UseVisualStyleBackColor = false;
+            this.BtnClose_AP.Click += new System.EventHandler(this.BtnClose_AP_Click);
             // 
             // txtPlayerName_NP
             // 
@@ -193,6 +213,7 @@
             this.pnlNewPlayer.BackColor = System.Drawing.Color.Transparent;
             this.pnlNewPlayer.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.Option_Board_bg;
             this.pnlNewPlayer.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pnlNewPlayer.Controls.Add(this.lblTimer);
             this.pnlNewPlayer.Controls.Add(this.BtnClose_NP);
             this.pnlNewPlayer.Controls.Add(this.btnLogin_NP);
             this.pnlNewPlayer.Controls.Add(this.txtPlayerName_NP);
@@ -202,6 +223,23 @@
             this.pnlNewPlayer.Size = new System.Drawing.Size(737, 478);
             this.pnlNewPlayer.TabIndex = 8;
             this.pnlNewPlayer.Visible = false;
+            // 
+            // BtnClose_NP
+            // 
+            this.BtnClose_NP.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.BtnClose_NP.BackColor = System.Drawing.Color.Transparent;
+            this.BtnClose_NP.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.button_bg;
+            this.BtnClose_NP.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.BtnClose_NP.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.BtnClose_NP.Font = new System.Drawing.Font("Poor Richard", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnClose_NP.ForeColor = System.Drawing.Color.Khaki;
+            this.BtnClose_NP.Location = new System.Drawing.Point(265, 350);
+            this.BtnClose_NP.Name = "BtnClose_NP";
+            this.BtnClose_NP.Size = new System.Drawing.Size(199, 89);
+            this.BtnClose_NP.TabIndex = 8;
+            this.BtnClose_NP.Text = "Close";
+            this.BtnClose_NP.UseVisualStyleBackColor = false;
+            this.BtnClose_NP.Click += new System.EventHandler(this.BtnClose_NP_Click);
             // 
             // btnLogin_NP
             // 
@@ -228,39 +266,33 @@
             this.txtPassword_NP.Size = new System.Drawing.Size(259, 22);
             this.txtPassword_NP.TabIndex = 2;
             // 
-            // BtnClose_NP
+            // lblTimer
             // 
-            this.BtnClose_NP.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.BtnClose_NP.BackColor = System.Drawing.Color.Transparent;
-            this.BtnClose_NP.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.button_bg;
-            this.BtnClose_NP.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.BtnClose_NP.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.BtnClose_NP.Font = new System.Drawing.Font("Poor Richard", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BtnClose_NP.ForeColor = System.Drawing.Color.Khaki;
-            this.BtnClose_NP.Location = new System.Drawing.Point(265, 350);
-            this.BtnClose_NP.Name = "BtnClose_NP";
-            this.BtnClose_NP.Size = new System.Drawing.Size(199, 89);
-            this.BtnClose_NP.TabIndex = 8;
-            this.BtnClose_NP.Text = "Close";
-            this.BtnClose_NP.UseVisualStyleBackColor = false;
-            this.BtnClose_NP.Click += new System.EventHandler(this.BtnClose_NP_Click);
+            this.lblTimer.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblTimer.AutoSize = true;
+            this.lblTimer.BackColor = System.Drawing.Color.Transparent;
+            this.lblTimer.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lblTimer.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTimer.ForeColor = System.Drawing.Color.Gold;
+            this.lblTimer.Location = new System.Drawing.Point(274, 55);
+            this.lblTimer.Name = "lblTimer";
+            this.lblTimer.Size = new System.Drawing.Size(172, 40);
+            this.lblTimer.TabIndex = 36;
+            this.lblTimer.Text = "New Player";
             // 
-            // BtnClose_AP
+            // label1
             // 
-            this.BtnClose_AP.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.BtnClose_AP.BackColor = System.Drawing.Color.Transparent;
-            this.BtnClose_AP.BackgroundImage = global::The_Treasure_Quest.Properties.Resources.button_bg;
-            this.BtnClose_AP.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.BtnClose_AP.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.BtnClose_AP.Font = new System.Drawing.Font("Poor Richard", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BtnClose_AP.ForeColor = System.Drawing.Color.Khaki;
-            this.BtnClose_AP.Location = new System.Drawing.Point(258, 350);
-            this.BtnClose_AP.Name = "BtnClose_AP";
-            this.BtnClose_AP.Size = new System.Drawing.Size(199, 89);
-            this.BtnClose_AP.TabIndex = 9;
-            this.BtnClose_AP.Text = "Close";
-            this.BtnClose_AP.UseVisualStyleBackColor = false;
-            this.BtnClose_AP.Click += new System.EventHandler(this.BtnClose_AP_Click);
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label1.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Gold;
+            this.label1.Location = new System.Drawing.Point(249, 57);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(221, 40);
+            this.label1.TabIndex = 37;
+            this.label1.Text = "Already Played";
             // 
             // Home_Page
             // 
@@ -269,8 +301,8 @@
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(882, 653);
             this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.pnlAlreadyPlayed);
             this.Controls.Add(this.pnlNewPlayer);
+            this.Controls.Add(this.pnlAlreadyPlayed);
             this.Controls.Add(this.btnNewPlayer);
             this.Controls.Add(this.btnEnter);
             this.Controls.Add(this.btnAlreadyPlayed);
@@ -304,6 +336,8 @@
         private System.Windows.Forms.TextBox txtPassword_NP;
         private System.Windows.Forms.Button BtnClose_NP;
         private System.Windows.Forms.Button BtnClose_AP;
+        private System.Windows.Forms.Label lblTimer;
+        private System.Windows.Forms.Label label1;
     }
 }
 

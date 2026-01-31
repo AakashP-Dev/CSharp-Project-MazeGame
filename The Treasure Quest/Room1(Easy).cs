@@ -36,7 +36,6 @@ namespace The_Treasure_Quest
                         return true;
                     }
                 }
-
             }
             return false;
         }

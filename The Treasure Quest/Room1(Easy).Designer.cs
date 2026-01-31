@@ -233,6 +233,7 @@
             this.pictureBox12.Size = new System.Drawing.Size(104, 34);
             this.pictureBox12.TabIndex = 11;
             this.pictureBox12.TabStop = false;
+            this.pictureBox12.Tag = "Wall";
             // 
             // pictureBox13
             // 
@@ -505,7 +506,7 @@
             this.lblTimer.ForeColor = System.Drawing.Color.Gold;
             this.lblTimer.Location = new System.Drawing.Point(641, 26);
             this.lblTimer.Name = "lblTimer";
-            this.lblTimer.Size = new System.Drawing.Size(101, 41);
+            this.lblTimer.Size = new System.Drawing.Size(99, 40);
             this.lblTimer.TabIndex = 35;
             this.lblTimer.Text = "Time:";
             // 
