@@ -36,15 +36,15 @@
             this.txtPassword_AP = new System.Windows.Forms.TextBox();
             this.btnLogin_AP = new System.Windows.Forms.Button();
             this.pnlAlreadyPlayed = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
             this.playerList = new System.Windows.Forms.ComboBox();
             this.BtnClose_AP = new System.Windows.Forms.Button();
             this.txtPlayerName_NP = new System.Windows.Forms.TextBox();
             this.pnlNewPlayer = new System.Windows.Forms.Panel();
+            this.lblTimer = new System.Windows.Forms.Label();
             this.BtnClose_NP = new System.Windows.Forms.Button();
             this.btnLogin_NP = new System.Windows.Forms.Button();
             this.txtPassword_NP = new System.Windows.Forms.TextBox();
-            this.lblTimer = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.pnlAlreadyPlayed.SuspendLayout();
             this.pnlNewPlayer.SuspendLayout();
@@ -77,6 +77,7 @@
             this.btnEnter.TabIndex = 1;
             this.btnEnter.Text = "Enter";
             this.btnEnter.UseVisualStyleBackColor = false;
+            this.btnEnter.Visible = false;
             this.btnEnter.Click += new System.EventHandler(this.BtnEnter_Click);
             // 
             // btnNewPlayer
@@ -167,11 +168,25 @@
             this.pnlAlreadyPlayed.Controls.Add(this.btnLogin_AP);
             this.pnlAlreadyPlayed.Controls.Add(this.txtPassword_AP);
             this.pnlAlreadyPlayed.Controls.Add(this.BtnClose_AP);
-            this.pnlAlreadyPlayed.Location = new System.Drawing.Point(76, 136);
+            this.pnlAlreadyPlayed.Location = new System.Drawing.Point(76, 133);
             this.pnlAlreadyPlayed.Name = "pnlAlreadyPlayed";
             this.pnlAlreadyPlayed.Size = new System.Drawing.Size(737, 490);
             this.pnlAlreadyPlayed.TabIndex = 4;
             this.pnlAlreadyPlayed.Visible = false;
+            // 
+            // label1
+            // 
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label1.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Gold;
+            this.label1.Location = new System.Drawing.Point(249, 57);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(221, 40);
+            this.label1.TabIndex = 37;
+            this.label1.Text = "Already Played";
             // 
             // playerList
             // 
@@ -224,6 +239,20 @@
             this.pnlNewPlayer.TabIndex = 8;
             this.pnlNewPlayer.Visible = false;
             // 
+            // lblTimer
+            // 
+            this.lblTimer.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblTimer.AutoSize = true;
+            this.lblTimer.BackColor = System.Drawing.Color.Transparent;
+            this.lblTimer.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lblTimer.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTimer.ForeColor = System.Drawing.Color.Gold;
+            this.lblTimer.Location = new System.Drawing.Point(274, 55);
+            this.lblTimer.Name = "lblTimer";
+            this.lblTimer.Size = new System.Drawing.Size(172, 40);
+            this.lblTimer.TabIndex = 36;
+            this.lblTimer.Text = "New Player";
+            // 
             // BtnClose_NP
             // 
             this.BtnClose_NP.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -265,34 +294,6 @@
             this.txtPassword_NP.Name = "txtPassword_NP";
             this.txtPassword_NP.Size = new System.Drawing.Size(259, 22);
             this.txtPassword_NP.TabIndex = 2;
-            // 
-            // lblTimer
-            // 
-            this.lblTimer.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.lblTimer.AutoSize = true;
-            this.lblTimer.BackColor = System.Drawing.Color.Transparent;
-            this.lblTimer.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblTimer.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTimer.ForeColor = System.Drawing.Color.Gold;
-            this.lblTimer.Location = new System.Drawing.Point(274, 55);
-            this.lblTimer.Name = "lblTimer";
-            this.lblTimer.Size = new System.Drawing.Size(172, 40);
-            this.lblTimer.TabIndex = 36;
-            this.lblTimer.Text = "New Player";
-            // 
-            // label1
-            // 
-            this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label1.Font = new System.Drawing.Font("Goudy Old Style", 19.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Gold;
-            this.label1.Location = new System.Drawing.Point(249, 57);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(221, 40);
-            this.label1.TabIndex = 37;
-            this.label1.Text = "Already Played";
             // 
             // Home_Page
             // 
